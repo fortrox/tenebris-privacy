@@ -139,13 +139,15 @@
       <li><strong class="label">Adresse IP :</strong> votre adresse IP est utilisée temporairement pour limiter les abus (rate limiting). Elle est stockée sous forme de compteur dans Upstash Redis, supprimée automatiquement après 24 heures.</li>
       <li><strong class="label">Identifiant pseudonyme d'appareil (Ouija) :</strong> dans le cadre de la fonctionnalité Ouija, votre application transmet un identifiant aléatoire d'appareil (UUID généré localement) afin de garantir qu'une révélation mensuelle ne se produise qu'une fois par mois. Le serveur stocke uniquement un drapeau opaque (« 1 ») associé à cet identifiant, supprimé automatiquement après 35 jours. Aucun prénom, aucun message, aucune information personnelle n'est conservée à cette occasion.</li>
       <li><strong class="label">Données d'achat in-app :</strong> les achats et abonnements sont gérés par RevenueCat, qui collecte un identifiant pseudonyme d'appareil et les informations de transaction transmises par Google Play. Nous n'avons jamais accès à vos données bancaires ou à votre numéro de carte.</li>
+      <li><strong class="label">Identifiant de connexion anonyme (Firebase Authentication) :</strong> au lancement, l'Application crée une session anonyme auprès de Firebase (Google) afin de sécuriser les échanges avec notre serveur. Seul un identifiant technique aléatoire est créé ; aucun nom, email ou numéro de téléphone n'est demandé.</li>
+      <li><strong class="label">Statistiques d'utilisation (Google Analytics for Firebase) — uniquement avec votre accord :</strong> si vous acceptez lors de la demande affichée dans l'Application, celle-ci transmet à Google des données d'utilisation : ouverture de l'Application, écrans consultés, fin d'un tirage (avec le type de tirage), réponse de l'Oracle, achats, ainsi que des informations techniques (modèle d'appareil, version du système, pays approximatif), un identifiant d'instance de l'Application et l'identifiant publicitaire de l'appareil. Ces données servent à comprendre l'usage de l'Application et à mesurer l'efficacité de nos campagnes publicitaires Google Ads. <strong>Le contenu de vos tirages et de vos questions n'est jamais transmis</strong>, et la <strong>personnalisation publicitaire est désactivée</strong>. Sans votre accord, aucune de ces données n'est collectée. Vous pouvez changer d'avis à tout moment dans Paramètres &gt; Données personnelles &gt; Statistiques.</li>
     </ul>
 
     <h2>4. Bases légales du traitement (article 6 RGPD)</h2>
     <ul>
       <li><strong class="label">Exécution du contrat (art. 6.1.b) :</strong> traitement des achats, abonnements et fourniture des fonctionnalités payantes.</li>
       <li><strong class="label">Intérêt légitime (art. 6.1.f) :</strong> protection contre les abus (rate limiting par IP), assurer la stabilité du service.</li>
-      <li><strong class="label">Consentement (art. 6.1.a) :</strong> envoi volontaire de messages à l'Oracle IA, saisie de votre date de naissance pour l'astrologie. Vous pouvez retirer votre consentement à tout moment.</li>
+      <li><strong class="label">Consentement (art. 6.1.a) :</strong> envoi volontaire de messages à l'Oracle IA, saisie de votre date de naissance pour l'astrologie, statistiques d'utilisation et mesure publicitaire (Google Analytics for Firebase). Vous pouvez retirer votre consentement à tout moment.</li>
     </ul>
 
     <h2>5. Durées de conservation</h2>
@@ -155,6 +157,7 @@
       <li>Compteurs IP de rate limiting : suppression automatique après 24 heures.</li>
       <li>Drapeau mensuel Ouija (identifiant d'appareil pseudonyme) : suppression automatique après 35 jours.</li>
       <li>Données d'achat (RevenueCat / Google Play) : conservées selon les obligations comptables et fiscales applicables, généralement 7 ans en Belgique pour les obligations fiscales.</li>
+      <li>Statistiques d'utilisation (Google Analytics) : données détaillées conservées 2 mois (durée par défaut de Google Analytics), puis seules des statistiques agrégées subsistent.</li>
     </ul>
 
     <h2>6. Sous-traitants et services tiers</h2>
@@ -165,6 +168,7 @@
       <li><strong class="label">Vercel</strong> (États-Unis) — Hébergement du backend serverless. <a href="https://vercel.com/legal/privacy-policy" target="_blank">Politique</a></li>
       <li><strong class="label">Upstash</strong> (États-Unis / UE) — Stockage Redis temporaire pour rate limiting. <a href="https://upstash.com/trust/privacy.pdf" target="_blank">Politique</a></li>
       <li><strong class="label">Google Play</strong> (États-Unis) — Distribution de l'Application et gestion des paiements. <a href="https://policies.google.com/privacy" target="_blank">Politique</a></li>
+      <li><strong class="label">Google Firebase</strong> (Google Ireland Ltd / Google LLC, UE / États-Unis) — Connexion anonyme (Firebase Authentication) et, avec votre accord uniquement, statistiques d'utilisation et mesure publicitaire (Google Analytics for Firebase, Google Ads). <a href="https://firebase.google.com/support/privacy" target="_blank">Politique</a></li>
     </ul>
 
     <h2>7. Transferts de données hors Union Européenne</h2>
@@ -207,7 +211,9 @@
     <p>Aucun système n'étant invulnérable, nous ne pouvons garantir une sécurité absolue. En cas de violation de données affectant vos droits, nous vous en informerons conformément aux obligations RGPD.</p>
 
     <h2>12. Cookies et traceurs</h2>
-    <p>L'Application mobile <strong>n'utilise pas de cookies</strong>. Aucun traceur publicitaire n'est intégré. Aucune donnée n'est partagée à des fins de profilage publicitaire.</p>
+    <p>L'Application mobile <strong>n'utilise pas de cookies</strong>.</p>
+    <p>Elle intègre le kit Google Analytics for Firebase, qui <strong>reste désactivé tant que vous n'avez pas donné votre accord</strong>. La question vous est posée une seule fois, avec deux boutons de même importance (« Accepter » / « Refuser »). Si vous acceptez, l'identifiant d'instance de l'Application et l'identifiant publicitaire de l'appareil sont utilisés pour mesurer l'usage de l'Application et l'efficacité de nos publicités. <strong>Aucune donnée n'est utilisée pour vous proposer des publicités personnalisées.</strong></p>
+    <p>Vous pouvez retirer votre accord à tout moment dans Paramètres &gt; Données personnelles &gt; Statistiques, et réinitialiser l'identifiant publicitaire dans les réglages Google de votre appareil.</p>
 
     <h2>13. Modifications de la politique</h2>
     <p>Cette politique peut être amenée à évoluer. La version en vigueur est toujours celle publiée à l'adresse de cette page. La date de dernière mise à jour figure en bas de ce document. En cas de modification substantielle, une notification pourra être affichée dans l'Application.</p>
@@ -264,13 +270,15 @@
       <li><strong class="label">IP address:</strong> your IP address is used temporarily to prevent abuse (rate limiting). It is stored as a counter in Upstash Redis and automatically deleted after 24 hours.</li>
       <li><strong class="label">Pseudonymous device identifier (Ouija):</strong> within the Ouija feature, your app transmits a random device identifier (locally generated UUID) to ensure that a monthly revelation occurs only once per month. The server stores only an opaque flag ("1") associated with this identifier, automatically deleted after 35 days. No name, message, or personal information is retained on this occasion.</li>
       <li><strong class="label">In-app purchase data:</strong> purchases and subscriptions are managed by RevenueCat, which collects a pseudonymous device identifier and transaction information transmitted by Google Play. We never have access to your banking data or card number.</li>
+      <li><strong class="label">Anonymous sign-in identifier (Firebase Authentication):</strong> at launch, the App creates an anonymous session with Firebase (Google) to secure exchanges with our server. Only a random technical identifier is created; no name, email or phone number is requested.</li>
+      <li><strong class="label">Usage statistics (Google Analytics for Firebase) — only with your consent:</strong> if you accept when asked in the App, the App sends usage data to Google: App opens, screens viewed, completion of a reading (with the reading type), Oracle answers, purchases, as well as technical information (device model, OS version, approximate country), an App instance identifier and the device's advertising identifier. This data is used to understand how the App is used and to measure the effectiveness of our Google Ads campaigns. <strong>The content of your readings and questions is never sent</strong>, and <strong>ad personalisation is disabled</strong>. Without your consent, none of this data is collected. You can change your mind at any time in Settings &gt; Personal data &gt; Statistics.</li>
     </ul>
 
     <h2>4. Legal Bases for Processing (GDPR Article 6)</h2>
     <ul>
       <li><strong class="label">Performance of the contract (Art. 6.1.b):</strong> processing of purchases, subscriptions and provision of paid features.</li>
       <li><strong class="label">Legitimate interest (Art. 6.1.f):</strong> protection against abuse (IP rate limiting), ensuring service stability.</li>
-      <li><strong class="label">Consent (Art. 6.1.a):</strong> voluntary sending of messages to the AI Oracle, entry of your date of birth for astrology. You may withdraw your consent at any time.</li>
+      <li><strong class="label">Consent (Art. 6.1.a):</strong> voluntary sending of messages to the AI Oracle, entry of your date of birth for astrology, usage statistics and ad measurement (Google Analytics for Firebase). You may withdraw your consent at any time.</li>
     </ul>
 
     <h2>5. Retention Periods</h2>
@@ -280,6 +288,7 @@
       <li>IP rate limiting counters: automatically deleted after 24 hours.</li>
       <li>Ouija monthly flag (pseudonymous device identifier): automatically deleted after 35 days.</li>
       <li>Purchase data (RevenueCat / Google Play): retained according to applicable accounting and tax obligations, generally 7 years in Belgium for tax purposes.</li>
+      <li>Usage statistics (Google Analytics): detailed data retained for 2 months (Google Analytics default), after which only aggregated statistics remain.</li>
     </ul>
 
     <h2>6. Subprocessors and Third-Party Services</h2>
@@ -290,6 +299,7 @@
       <li><strong class="label">Vercel</strong> (United States) — Serverless backend hosting. <a href="https://vercel.com/legal/privacy-policy" target="_blank">Policy</a></li>
       <li><strong class="label">Upstash</strong> (United States / EU) — Temporary Redis storage for rate limiting. <a href="https://upstash.com/trust/privacy.pdf" target="_blank">Policy</a></li>
       <li><strong class="label">Google Play</strong> (United States) — App distribution and payment management. <a href="https://policies.google.com/privacy" target="_blank">Policy</a></li>
+      <li><strong class="label">Google Firebase</strong> (Google Ireland Ltd / Google LLC, EU / United States) — Anonymous sign-in (Firebase Authentication) and, only with your consent, usage statistics and ad measurement (Google Analytics for Firebase, Google Ads). <a href="https://firebase.google.com/support/privacy" target="_blank">Policy</a></li>
     </ul>
 
     <h2>7. Data Transfers Outside the European Union</h2>
@@ -332,7 +342,9 @@
     <p>As no system is invulnerable, we cannot guarantee absolute security. In the event of a data breach affecting your rights, we will notify you in accordance with GDPR obligations.</p>
 
     <h2>12. Cookies and Trackers</h2>
-    <p>The mobile App <strong>does not use cookies</strong>. No advertising trackers are integrated. No data is shared for advertising profiling purposes.</p>
+    <p>The mobile App <strong>does not use cookies</strong>.</p>
+    <p>It includes the Google Analytics for Firebase SDK, which <strong>remains disabled until you give your consent</strong>. You are asked once, with two equally prominent buttons ("Accept" / "Decline"). If you accept, the App instance identifier and the device's advertising identifier are used to measure App usage and the effectiveness of our ads. <strong>No data is used to show you personalised ads.</strong></p>
+    <p>You can withdraw your consent at any time in Settings &gt; Personal data &gt; Statistics, and reset the advertising identifier in your device's Google settings.</p>
 
     <h2>13. Policy Modifications</h2>
     <p>This policy may evolve over time. The version in force is always the one published at this page's address. The last update date appears at the bottom of this document. In the event of substantial modification, a notification may be displayed in the App.</p>
@@ -346,7 +358,7 @@
 
   </div>
 
-  <p class="updated">Dernière mise à jour · Last updated: April 25, 2026</p>
+  <p class="updated">Dernière mise à jour · Last updated: November 20, 2026</p>
 
 </div>
 </body>
