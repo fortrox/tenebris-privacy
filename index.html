@@ -85,280 +85,481 @@
       letter-spacing: 1px;
       font-size: 0.9rem;
     }
+    ol { margin: 8px 0 16px 28px; color: #aaa; }
+    .table-wrap { overflow-x: auto; margin: 8px 0 16px; }
+    table { width: 100%; border-collapse: collapse; color: #aaa; font-size: 0.95rem; }
+    th, td { border: 1px solid #C9A84C33; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { color: #C9A84C; background: #14110A; font-weight: normal; }
+    td strong, p strong, li strong { color: #ddd; }
   </style>
 </head>
 <body>
 <div class="container">
 
   <h1>✦ TENEBRIS ✦</h1>
-  <p class="subtitle">Politique de Confidentialité · Privacy Policy</p>
+  <p class="subtitle">Politique de Confidentialité · Privacy Policy · Política de privacidad</p>
 
   <div class="lang-switch">
     <a href="#francais">🇫🇷 Français</a>
     <a href="#english">🇬🇧 English</a>
+    <a href="#espanol">🇪🇸 Español</a>
   </div>
 
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <!--  FRANÇAIS                                               -->
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <div id="francais">
+  <!-- FRANÇAIS -->
+  <div id="francais" lang="fr">
 
-    <h2>1. Préambule et identité du responsable de traitement</h2>
-    <p>La présente politique de confidentialité régit le traitement des données personnelles dans le cadre de l'utilisation de l'application mobile <strong style="color:#C9A84C">Tenebris</strong> (ci-après « l'Application »).</p>
-    <p>Le responsable de traitement au sens du Règlement (UE) 2016/679 (RGPD) est :</p>
-    <p style="margin-left:20px;">
-      <strong class="label">Studio Tenebris</strong><br>
-      1140 Bruxelles, Belgique<br>
-      Email : <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a>
-    </p>
-    <p>Tenebris est éditée par un développeur indépendant agissant en qualité de personne physique. Toute question relative à vos données personnelles peut être adressée à l'email ci-dessus.</p>
-
-    <h2>2. Nature de l'Application — Avertissement essentiel</h2>
+    <p><strong>Dernière mise à jour : 28 novembre 2026</strong></p>
+    <p>Cette page explique, simplement, quelles données l'application Tenebris utilise, où elles vont, combien de temps elles sont gardées et comment exercer vos droits.</p>
     <div class="disclaimer-box">
-      <p><strong style="color:#C9A84C">Avertissement de divertissement.</strong> Tenebris est une application de <strong>divertissement culturel et ésotérique</strong>. Le contenu présenté (tarot, astrologie, runes, oracles, rituels, grimoire, méditations) s'inspire de traditions historiques, mythologiques et symboliques à des fins récréatives et contemplatives.</p>
-      <p>Le contenu de l'Application <strong>ne constitue en aucun cas</strong> un avis médical, psychologique, psychiatrique, juridique, financier, ou un diagnostic professionnel d'aucune sorte.</p>
-      <p>Pour toute question relevant de la santé physique ou mentale, du droit, de la finance, ou de toute situation personnelle sérieuse, vous êtes invité à consulter un professionnel qualifié et agréé.</p>
+      <p><strong style="color:#C9A84C">Avertissement de divertissement.</strong> Tenebris est une application de <strong>divertissement ésotérique</strong>. Ses contenus (tarot, astrologie, runes, oracle, Ouija, rituels, interprétation des rêves) s'inspirent de traditions historiques, mythologiques et symboliques, à des fins récréatives. Les réponses de l'IA sont des textes de divertissement.</p>
+      <p>Ces contenus <strong>ne sont en aucun cas</strong> des conseils médicaux, psychologiques, juridiques ou financiers, ni un diagnostic professionnel.</p>
+      <p>Pour toute question de santé physique ou mentale, de droit, de finances ou toute situation personnelle sérieuse, consultez un professionnel qualifié.</p>
     </div>
-    <p><strong class="label">Classification d'âge :</strong> <span class="age-badge">18+</span> &nbsp; L'Application est destinée à un public adulte exclusivement.</p>
-
-    <h2>3. Données personnelles collectées</h2>
-
-    <h3>3.1 Données stockées localement sur votre appareil</h3>
-    <p>Les données suivantes sont enregistrées uniquement sur votre appareil via le système AsyncStorage de React Native, et <strong>ne sont jamais transmises à nos serveurs</strong> :</p>
+    <p><strong class="label">Classification d'âge :</strong> <span class="age-badge">18+</span> &nbsp; L'application est réservée aux personnes de 18 ans et plus.</p>
+    <h2>1. Qui est responsable de vos données ?</h2>
+    <p><strong>L. Dehaudt (Studio Tenebris)</strong> — développeur indépendant (personne physique), 1140 Bruxelles, Belgique.<br>
+      Contact : <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong></p>
+    <p>Tenebris n'a pas de délégué à la protection des données ; écrivez à l'adresse ci-dessus pour toute question.</p>
+    <h2>2. En bref</h2>
     <ul>
-      <li>Vos préférences d'application (langue, thème)</li>
-      <li>Votre date de naissance et signe astrologique (saisis volontairement pour les calculs d'astrologie et de numérologie)</li>
-      <li>Votre historique de tirages, vos favoris et notes personnelles</li>
-      <li>Vos compteurs d'utilisation quotidiens (limites de tirages gratuits)</li>
+      <li>Tenebris <strong>ne vous demande pas de créer de compte</strong>, ni d'adresse e-mail.</li>
+      <li>La plupart de vos données restent <strong>sur votre téléphone</strong>.</li>
+      <li><strong>Quand vous utilisez une fonction d'IA</strong> (oracle, Ouija, Spirit Box, interprétation de rêve, horoscope, rituel personnalisé, runes, Miroir), le texte nécessaire est envoyé à notre serveur, puis à un fournisseur d'intelligence artificielle (<strong>OpenAI</strong> ou <strong>Groq</strong>) pour écrire la réponse. Pour personnaliser l'oracle, cet envoi peut inclure votre <strong>prénom</strong>, votre <strong>thème astral</strong>, vos <strong>dernières questions</strong> et un <strong>extrait de vos derniers rêves</strong>.</li>
+      <li>Les <strong>statistiques Google Analytics</strong> ne sont activées <strong>que si vous acceptez</strong>. Vous pouvez changer d'avis à tout moment.</li>
+      <li>Aucune publicité n'est affichée dans l'application. Aucune donnée n'est vendue.</li>
     </ul>
-    <p>Ces données peuvent être supprimées à tout moment par l'utilisateur en désinstallant l'Application ou en utilisant les options de réinitialisation prévues dans les réglages.</p>
-
-    <h3>3.2 Données transmises à des serveurs tiers</h3>
+    <h2>3. Données gardées uniquement sur votre téléphone</h2>
+    <p>Ces données sont enregistrées dans la mémoire de l'application sur votre appareil :</p>
     <ul>
-      <li><strong class="label">Messages envoyés à l'Oracle IA :</strong> les questions que vous saisissez dans l'Oracle, l'Oracle des Couples ou l'Oracle des Affaires sont transmises à notre serveur backend (hébergé sur Vercel) puis à l'API Groq pour génération de la réponse. Le contenu de ces messages <strong>n'est pas stocké de manière persistante</strong> : il transite uniquement pour traitement et la réponse vous est immédiatement renvoyée.</li>
-      <li><strong class="label">Adresse IP :</strong> votre adresse IP est utilisée temporairement pour limiter les abus (rate limiting). Elle est stockée sous forme de compteur dans Upstash Redis, supprimée automatiquement après 24 heures.</li>
-      <li><strong class="label">Identifiant pseudonyme d'appareil (Ouija) :</strong> dans le cadre de la fonctionnalité Ouija, votre application transmet un identifiant aléatoire d'appareil (UUID généré localement) afin de garantir qu'une révélation mensuelle ne se produise qu'une fois par mois. Le serveur stocke uniquement un drapeau opaque (« 1 ») associé à cet identifiant, supprimé automatiquement après 35 jours. Aucun prénom, aucun message, aucune information personnelle n'est conservée à cette occasion.</li>
-      <li><strong class="label">Données d'achat in-app :</strong> les achats et abonnements sont gérés par RevenueCat, qui collecte un identifiant pseudonyme d'appareil et les informations de transaction transmises par Google Play. Nous n'avons jamais accès à vos données bancaires ou à votre numéro de carte.</li>
-      <li><strong class="label">Identifiant de connexion anonyme (Firebase Authentication) :</strong> au lancement, l'Application crée une session anonyme auprès de Firebase (Google) afin de sécuriser les échanges avec notre serveur. Seul un identifiant technique aléatoire est créé ; aucun nom, email ou numéro de téléphone n'est demandé.</li>
-      <li><strong class="label">Statistiques d'utilisation (Google Analytics for Firebase) — uniquement avec votre accord :</strong> si vous acceptez lors de la demande affichée dans l'Application, celle-ci transmet à Google des données d'utilisation : ouverture de l'Application, écrans consultés, fin d'un tirage (avec le type de tirage), réponse de l'Oracle, achats, ainsi que des informations techniques (modèle d'appareil, version du système, pays approximatif), un identifiant d'instance de l'Application et l'identifiant publicitaire de l'appareil. Ces données servent à comprendre l'usage de l'Application et à mesurer l'efficacité de nos campagnes publicitaires Google Ads. <strong>Le contenu de vos tirages et de vos questions n'est jamais transmis</strong>, et la <strong>personnalisation publicitaire est désactivée</strong>. Sans votre accord, aucune de ces données n'est collectée. Vous pouvez changer d'avis à tout moment dans Paramètres &gt; Données personnelles &gt; Statistiques.</li>
+      <li>votre date et votre heure de naissance ;</li>
+      <li>vos préférences (langue, thème clair ou sombre) ;</li>
+      <li>votre historique de tirages et de questions, vos favoris ;</li>
+      <li>votre journal de rêves ;</li>
+      <li>vos compteurs (énergie, tirages du jour), votre progression, vos rappels programmés.</li>
     </ul>
-
-    <h2>4. Bases légales du traitement (article 6 RGPD)</h2>
+    <p>Votre <strong>date de naissance n'est jamais envoyée</strong> : seuls les signes calculés à partir d'elle peuvent l'être (voir point 4).</p>
+    <p><strong>Attention :</strong> certaines de ces données sont aussi envoyées, en partie, quand vous utilisez l'IA (voir point 4). Et si la <strong>sauvegarde Android</strong> de votre téléphone est activée, Android peut copier les données de l'application dans votre sauvegarde Google personnelle et les restaurer si vous réinstallez l'application. Cette sauvegarde est gérée par Google et par vous, pas par Tenebris.</p>
+    <h2>4. Données envoyées quand vous utilisez l'IA</h2>
+    <h3>Ce qui est envoyé</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Fonction</th><th>Ce qui part</th></tr>
+      <tr><td>Oracle</td><td>Votre question et la conversation en cours. <strong>Et, pour personnaliser la réponse :</strong> votre prénom (si vous l'avez indiqué), les signes de votre thème astral (Soleil, Lune, Ascendant, Vénus, Mars), vos 5 dernières questions à l'oracle (début de chaque question) et vos 3 derniers rêves (titre et début du texte).</td></tr>
+      <tr><td>Interprétation d'un rêve</td><td>Le titre et le <strong>texte complet</strong> du rêve.</td></tr>
+      <tr><td>Horoscope</td><td>Les signes de votre thème astral (sans votre date de naissance) et la date du jour.</td></tr>
+      <tr><td>Ouija, Spirit Box, carte du jour, Oui/Non</td><td>Votre question et les cartes tirées.</td></tr>
+      <tr><td>Rituel personnalisé</td><td>Votre intention, l'élément et le moment choisis.</td></tr>
+      <tr><td>Runes</td><td>Les runes tirées et le nom du tirage.</td></tr>
+      <tr><td>Miroir</td><td>Votre prénom (si vous l'avez indiqué).</td></tr>
+    </table></div>
+    <p>Avec ces textes partent aussi : la langue, le thème visuel, votre niveau dans l'application, et un <strong>identifiant anonyme</strong> (voir point 5).</p>
+    <p><strong>Conseil :</strong> n'écrivez pas dans vos questions ou vos rêves d'informations que vous ne voulez pas confier à un service en ligne (santé, nom d'une autre personne, coordonnées, etc.).</p>
+    <h3>Où ça va</h3>
+    <ol>
+      <li><strong>Notre serveur</strong>, hébergé par <strong>Vercel</strong> (États-Unis). Il vérifie que la demande vient bien de l'application, puis transmet le texte à l'IA. Notre code <strong>n'enregistre pas</strong> le contenu de vos questions ; il n'enregistre que des messages d'erreur techniques.</li>
+      <li><strong>Le fournisseur d'IA</strong> qui écrit la réponse : <strong>OpenAI</strong> (États-Unis) en priorité, <strong>Groq</strong> (États-Unis) en secours si OpenAI ne répond pas (ou l'inverse selon nos réglages).</li>
+    </ol>
+    <h3>Combien de temps</h3>
     <ul>
-      <li><strong class="label">Exécution du contrat (art. 6.1.b) :</strong> traitement des achats, abonnements et fourniture des fonctionnalités payantes.</li>
-      <li><strong class="label">Intérêt légitime (art. 6.1.f) :</strong> protection contre les abus (rate limiting par IP), assurer la stabilité du service.</li>
-      <li><strong class="label">Consentement (art. 6.1.a) :</strong> envoi volontaire de messages à l'Oracle IA, saisie de votre date de naissance pour l'astrologie, statistiques d'utilisation et mesure publicitaire (Google Analytics for Firebase). Vous pouvez retirer votre consentement à tout moment.</li>
+      <li>Sur notre serveur : le texte n'est pas stocké ; il ne sert que le temps de produire la réponse.</li>
+      <li>Chez <strong>Groq</strong> : conservées selon la politique de Groq (<a href="https://groq.com/privacy-policy" target="_blank" rel="noopener">groq.com/privacy-policy</a>).</li>
+      <li>Chez <strong>OpenAI</strong> : les données ne sont <strong>pas utilisées pour entraîner</strong> ses modèles (partage désactivé sur notre compte). OpenAI peut les conserver <strong>jusqu'à 30 jours</strong>, uniquement pour détecter les abus, puis les supprime (<a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">openai.com/enterprise-privacy</a>).</li>
+      <li>Journaux techniques de Vercel (adresse IP, heure, page appelée) : conservés selon la politique de Vercel (<a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a>).</li>
     </ul>
-
-    <h2>5. Durées de conservation</h2>
+    <h3>Pourquoi (base légale)</h3>
+    <p>Pour vous fournir la réponse que vous demandez : <strong>exécution du service</strong> (article 6.1.b du RGPD).</p>
+    <h2>5. Identifiants techniques</h2>
+    <div class="table-wrap"><table>
+      <tr><th>Donnée</th><th>À quoi elle sert</th><th>Chez qui</th><th>Durée</th></tr>
+      <tr><td><strong>Identifiant anonyme Firebase</strong>, créé automatiquement au premier lancement (ce n'est pas un compte : pas de nom, pas d'e-mail)</td><td>Prouver à notre serveur que la demande vient de l'application ; limiter les abus</td><td>Google Firebase Authentication</td><td>Conservé jusqu'à ce que vous demandiez son effacement par e-mail (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, voir point 9)</td></tr>
+      <tr><td><strong>Compteur de demandes</strong> lié à cet identifiant</td><td>Empêcher l'usage abusif du serveur</td><td>Upstash (base Redis)</td><td>Effacé automatiquement <strong>24 heures</strong> après votre dernière demande de la journée</td></tr>
+      <tr><td><strong>Compteur mensuel de la Ouija</strong> lié à cet identifiant (aucun prénom stocké)</td><td>Limiter la révélation mensuelle</td><td>Upstash</td><td>Effacé automatiquement après <strong>35 jours</strong></td></tr>
+      <tr><td><strong>Adresse IP</strong></td><td>Nécessaire à toute connexion internet</td><td>Chaque service contacté</td><td>Non stockée par notre code ; voir journaux ci-dessus</td></tr>
+      <tr><td><strong>Identifiant d'installation Expo</strong></td><td>Télécharger les mises à jour de l'application</td><td>Expo (États-Unis)</td><td>Conservé selon la politique d'Expo (<a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a>)</td></tr>
+    </table></div>
+    <p>Base légale : <strong>intérêt légitime</strong> (sécurité et bon fonctionnement du service, article 6.1.f du RGPD).</p>
+    <h2>6. Achats</h2>
+    <p>Les achats et abonnements passent par <strong>Google Play</strong>. Leur gestion est assurée par <strong>RevenueCat</strong> (États-Unis), qui reçoit un <strong>identifiant anonyme</strong> et l'<strong>historique de vos achats</strong> (produit, date, statut). Nous n'avons <strong>jamais</strong> accès à votre carte bancaire ni à votre nom.</p>
     <ul>
-      <li>Données locales sur l'appareil : conservées tant que l'Application est installée, supprimables à tout moment par l'utilisateur.</li>
-      <li>Messages Oracle : aucune conservation persistante. Traitement transitoire uniquement.</li>
-      <li>Compteurs IP de rate limiting : suppression automatique après 24 heures.</li>
-      <li>Drapeau mensuel Ouija (identifiant d'appareil pseudonyme) : suppression automatique après 35 jours.</li>
-      <li>Données d'achat (RevenueCat / Google Play) : conservées selon les obligations comptables et fiscales applicables, généralement 7 ans en Belgique pour les obligations fiscales.</li>
-      <li>Statistiques d'utilisation (Google Analytics) : données détaillées conservées 2 mois (durée par défaut de Google Analytics), puis seules des statistiques agrégées subsistent.</li>
+      <li>Base légale : <strong>exécution du contrat</strong> (6.1.b) et, pour les pièces comptables, <strong>obligation légale</strong> (6.1.c).</li>
+      <li>Durée : conservé selon la politique de RevenueCat (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>) ; les pièces comptables et fiscales sont gardées pendant <strong>la durée légale de conservation comptable et fiscale (7 à 10 ans selon le document)</strong>.</li>
     </ul>
-
-    <h2>6. Sous-traitants et services tiers</h2>
-    <p>Nous faisons appel aux sous-traitants suivants pour le fonctionnement de l'Application :</p>
+    <h2>7. Statistiques et mesure publicitaire (seulement avec votre accord)</h2>
+    <p>Après l'accueil, l'application vous demande si vous acceptez les statistiques. <strong>Si vous refusez, rien n'est envoyé.</strong> Vous pouvez changer d'avis à tout moment dans <strong>Paramètres</strong>.</p>
+    <p>Si vous acceptez, <strong>Google Analytics for Firebase</strong> reçoit :</p>
     <ul>
-      <li><strong class="label">RevenueCat</strong> (États-Unis) — Gestion des abonnements et achats in-app. <a href="https://www.revenuecat.com/privacy" target="_blank">Politique</a></li>
-      <li><strong class="label">Groq</strong> (États-Unis) — Traitement des requêtes Oracle par intelligence artificielle. <a href="https://groq.com/privacy-policy" target="_blank">Politique</a></li>
-      <li><strong class="label">Vercel</strong> (États-Unis) — Hébergement du backend serverless. <a href="https://vercel.com/legal/privacy-policy" target="_blank">Politique</a></li>
-      <li><strong class="label">Upstash</strong> (États-Unis / UE) — Stockage Redis temporaire pour rate limiting. <a href="https://upstash.com/trust/privacy.pdf" target="_blank">Politique</a></li>
-      <li><strong class="label">Google Play</strong> (États-Unis) — Distribution de l'Application et gestion des paiements. <a href="https://policies.google.com/privacy" target="_blank">Politique</a></li>
-      <li><strong class="label">Google Firebase</strong> (Google Ireland Ltd / Google LLC, UE / États-Unis) — Connexion anonyme (Firebase Authentication) et, avec votre accord uniquement, statistiques d'utilisation et mesure publicitaire (Google Analytics for Firebase, Google Ads). <a href="https://firebase.google.com/support/privacy" target="_blank">Politique</a></li>
+      <li>des événements d'utilisation : ouverture de l'application, début de session, achat, tirage terminé (avec le type de tirage), réponse de l'oracle reçue ;</li>
+      <li>des informations techniques : identifiant d'instance de l'application, identifiant publicitaire de l'appareil, modèle d'appareil, version d'Android, pays ou région approximatifs.</li>
     </ul>
-
-    <h2>7. Transferts de données hors Union Européenne</h2>
-    <p>Certains de nos sous-traitants étant établis aux États-Unis, vos données peuvent y être transférées. Ces transferts sont encadrés par les mécanismes prévus par le RGPD :</p>
+    <p><strong>Le contenu de vos tirages, de vos questions et de vos rêves n'est jamais envoyé à Google Analytics.</strong></p>
+    <p>Ces données servent à comprendre l'usage de l'application et à <strong>mesurer l'efficacité de nos campagnes Google Ads</strong> (savoir si une installation venue d'une publicité a mené à un tirage). La <strong>personnalisation publicitaire est toujours désactivée</strong> : vos données ne servent pas à vous montrer des publicités ciblées.</p>
     <ul>
-      <li>Adhésion au <strong>Data Privacy Framework</strong> UE-USA pour les sous-traitants éligibles.</li>
-      <li>Clauses contractuelles types adoptées par la Commission européenne.</li>
+      <li>Base légale : <strong>votre consentement</strong> (6.1.a). Le retirer n'affecte pas ce qui a été fait avant.</li>
+      <li>Durée : les événements détaillés sont conservés <strong>2 mois</strong> ; les données liées à l'identifiant utilisateur <strong>14 mois</strong>, délai qui repart à chaque nouvelle utilisation de l'application.</li>
     </ul>
-    <p>Aucune donnée n'est transférée vers des pays ne disposant pas d'un niveau de protection adéquat.</p>
-
-    <h2>8. Vos droits (RGPD)</h2>
-    <p>Conformément au RGPD, vous disposez des droits suivants sur vos données personnelles :</p>
+    <h2>8. Liste des prestataires</h2>
+    <div class="table-wrap"><table>
+      <tr><th>Prestataire</th><th>Rôle</th><th>Pays</th></tr>
+      <tr><td>Vercel Inc.</td><td>Hébergement de notre serveur</td><td>États-Unis (serveur à Washington, région iad1)</td></tr>
+      <tr><td>OpenAI</td><td>Intelligence artificielle (réponses)</td><td>États-Unis</td></tr>
+      <tr><td>Groq Inc.</td><td>Intelligence artificielle (réponses)</td><td>États-Unis</td></tr>
+      <tr><td>Upstash Inc.</td><td>Compteurs anti-abus</td><td>États-Unis (société) ; localisation selon la politique d'Upstash (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
+      <tr><td>Google (Firebase Authentication)</td><td>Identifiant anonyme</td><td>États-Unis / Irlande</td></tr>
+      <tr><td>Google (Analytics for Firebase, Google Ads)</td><td>Statistiques et mesure publicitaire, <strong>avec accord</strong></td><td>États-Unis / Irlande</td></tr>
+      <tr><td>Google Play</td><td>Distribution de l'application, paiements</td><td>États-Unis / Irlande</td></tr>
+      <tr><td>RevenueCat Inc.</td><td>Gestion des achats</td><td>États-Unis</td></tr>
+      <tr><td>Expo (650 Industries Inc.)</td><td>Mises à jour de l'application</td><td>États-Unis</td></tr>
+    </table></div>
+    <p>Ces prestataires traitent les données pour notre compte. <strong>Aucune donnée n'est vendue.</strong></p>
+    <h3>Transferts hors de l'Union européenne</h3>
+    <p>Certaines de vos données sont transférées <strong>hors de l'Union européenne, aux États-Unis</strong>, en particulier :</p>
     <ul>
-      <li><strong class="label">Droit d'accès</strong> — obtenir confirmation du traitement et copie de vos données.</li>
-      <li><strong class="label">Droit de rectification</strong> — faire corriger des données inexactes.</li>
-      <li><strong class="label">Droit à l'effacement</strong> (« droit à l'oubli ») — demander la suppression de vos données.</li>
-      <li><strong class="label">Droit à la limitation</strong> du traitement.</li>
-      <li><strong class="label">Droit à la portabilité</strong> — recevoir vos données dans un format structuré.</li>
-      <li><strong class="label">Droit d'opposition</strong> au traitement fondé sur l'intérêt légitime.</li>
-      <li><strong class="label">Droit de retirer votre consentement</strong> à tout moment.</li>
-      <li><strong class="label">Droit de définir des directives</strong> relatives au sort de vos données après votre décès.</li>
+      <li>vers <strong>Vercel</strong> : notre serveur se trouve à Washington (États-Unis) ; tout ce que l'application envoie à l'IA y transite ;</li>
+      <li>vers <strong>OpenAI</strong> : le texte nécessaire pour écrire la réponse de l'IA ;</li>
+      <li>et vers les autres prestataires américains de la liste ci-dessus (Groq, Google, RevenueCat, Expo).</li>
     </ul>
-    <p>Pour exercer l'un de ces droits, contactez-nous à <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a>. Nous nous engageons à répondre dans un délai maximum d'un mois conformément à l'article 12 du RGPD.</p>
-
-    <h2>9. Réclamation auprès d'une autorité de contrôle</h2>
-    <p>Si vous estimez que le traitement de vos données personnelles n'est pas conforme au RGPD, vous avez le droit d'introduire une réclamation auprès de l'autorité de contrôle compétente :</p>
-    <p style="margin-left:20px;">
-      <strong class="label">Autorité de Protection des Données (APD)</strong><br>
-      Rue de la Presse 35, 1000 Bruxelles, Belgique<br>
-      Tél. : +32 (0)2 274 48 00<br>
-      Email : <a href="mailto:contact@apd-gba.be">contact@apd-gba.be</a><br>
-      Web : <a href="https://www.autoriteprotectiondonnees.be" target="_blank">autoriteprotectiondonnees.be</a>
-    </p>
-
-    <h2>10. Données concernant les mineurs</h2>
-    <p>Tenebris est exclusivement destinée à un public <strong>adulte âgé de 18 ans ou plus</strong>. Nous ne collectons pas sciemment de données personnelles auprès de personnes mineures. Si vous êtes parent ou tuteur et avez connaissance qu'un mineur nous a transmis des données, contactez-nous afin que nous procédions à leur suppression immédiate.</p>
-
-    <h2>11. Sécurité des données</h2>
-    <p>Les communications entre l'Application et nos serveurs sont chiffrées via HTTPS/TLS. Les clés d'API et secrets sont stockés en variables d'environnement sécurisées et ne sont jamais exposés dans le code de l'Application. L'accès au backend est restreint et contrôlé.</p>
-    <p>Aucun système n'étant invulnérable, nous ne pouvons garantir une sécurité absolue. En cas de violation de données affectant vos droits, nous vous en informerons conformément aux obligations RGPD.</p>
-
-    <h2>12. Cookies et traceurs</h2>
-    <p>L'Application mobile <strong>n'utilise pas de cookies</strong>.</p>
-    <p>Elle intègre le kit Google Analytics for Firebase, qui <strong>reste désactivé tant que vous n'avez pas donné votre accord</strong>. La question vous est posée une seule fois, avec deux boutons de même importance (« Accepter » / « Refuser »). Si vous acceptez, l'identifiant d'instance de l'Application et l'identifiant publicitaire de l'appareil sont utilisés pour mesurer l'usage de l'Application et l'efficacité de nos publicités. <strong>Aucune donnée n'est utilisée pour vous proposer des publicités personnalisées.</strong></p>
-    <p>Vous pouvez retirer votre accord à tout moment dans Paramètres &gt; Données personnelles &gt; Statistiques, et réinitialiser l'identifiant publicitaire dans les réglages Google de votre appareil.</p>
-
-    <h2>13. Modifications de la politique</h2>
-    <p>Cette politique peut être amenée à évoluer. La version en vigueur est toujours celle publiée à l'adresse de cette page. La date de dernière mise à jour figure en bas de ce document. En cas de modification substantielle, une notification pourra être affichée dans l'Application.</p>
-
-    <h2>14. Contact</h2>
-    <p>Pour toute question relative à la présente politique de confidentialité ou à vos données personnelles :</p>
-    <p style="margin-left:20px;">
-      Email : <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a><br>
-      Courrier : Studio Tenebris, 1140 Bruxelles, Belgique
-    </p>
+    <p>Ces transferts reposent, selon le prestataire, sur la <strong>certification Data Privacy Framework</strong> (cadre UE–États-Unis, article 45 du RGPD) ou sur les <strong>clauses contractuelles types</strong> de la Commission européenne (article 46 du RGPD). Vous pouvez nous demander plus d'informations sur ces garanties à <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>.</p>
+    <h2>9. Vos droits</h2>
+    <p>Vous pouvez à tout moment :</p>
+    <ul>
+      <li><strong>accéder</strong> à vos données et en obtenir une copie ;</li>
+      <li>les <strong>faire corriger</strong> ;</li>
+      <li>les <strong>faire effacer</strong> ;</li>
+      <li><strong>limiter</strong> leur utilisation ;</li>
+      <li>vous <strong>opposer</strong> à leur utilisation fondée sur l'intérêt légitime ;</li>
+      <li>les <strong>récupérer</strong> dans un format lisible (portabilité) ;</li>
+      <li><strong>retirer votre consentement</strong> aux statistiques (Paramètres).</li>
+    </ul>
+    <h3>Ce que vous pouvez faire vous-même, dans l'application</h3>
+    <ul>
+      <li><strong>Paramètres → Effacer les données</strong> : supprime votre prénom et votre thème natal.</li>
+      <li><strong>Paramètres → Vider l'historique</strong> : supprime l'historique de vos consultations.</li>
+      <li><strong>Journal de rêves</strong> : supprimez vos rêves.</li>
+      <li><strong>Paramètres → Données personnelles</strong> (statistiques) : coupe Google Analytics.</li>
+      <li><strong>Désinstaller l'application</strong> supprime les données du téléphone (sauf copie éventuelle dans votre sauvegarde Android, voir point 3).</li>
+    </ul>
+    <h3>Par e-mail</h3>
+    <p>Écrivez à <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>. Nous répondons dans un délai d'<strong>un mois</strong> (prolongeable de deux mois pour une demande complexe ; nous vous préviendrons).</p>
+    <p>Comme Tenebris n'utilise pas de compte, nous ne connaissons ni votre nom ni votre e-mail : nous ne pouvons retrouver des données liées à votre identifiant anonyme que si vous nous aidez à l'identifier. Les compteurs anti-abus s'effacent d'eux-mêmes (24 heures et 35 jours).</p>
+    <h3>Réclamation</h3>
+    <p>Si vous estimez que vos droits ne sont pas respectés, vous pouvez déposer une plainte auprès de l'<strong>Autorité de protection des données</strong> (Belgique) :<br>
+      Rue de la Presse 35, 1000 Bruxelles — <a href="mailto:contact@apd-gba.be">contact@apd-gba.be</a> — <a href="https://www.autoriteprotectiondonnees.be" target="_blank" rel="noopener">www.autoriteprotectiondonnees.be</a><br>
+      Si vous vivez dans un autre pays de l'Union européenne, vous pouvez aussi vous adresser à l'autorité de votre pays.</p>
+    <h2>10. Sécurité</h2>
+    <p>Toutes les communications entre l'application et les serveurs sont <strong>chiffrées (HTTPS)</strong>. L'accès à notre serveur est réservé à l'application. Aucun système n'est invulnérable ; en cas de fuite de données présentant un risque pour vous, nous vous informerons comme le prévoit le RGPD.</p>
+    <h2>11. Mineurs</h2>
+    <p>Tenebris est réservée aux <strong>18 ans et plus</strong>. Nous ne collectons pas sciemment de données de mineurs. Si vous pensez qu'un mineur utilise l'application, écrivez-nous.</p>
+    <h2>12. Décisions automatisées</h2>
+    <p>Les réponses de l'IA sont des textes de divertissement. Aucune décision ayant un effet juridique ou important sur vous n'est prise automatiquement.</p>
+    <h2>13. Modifications</h2>
+    <p>Nous mettrons cette page à jour si l'application change. La date en haut de page indique la dernière version. En cas de changement important, nous vous préviendrons dans l'application.</p>
 
   </div>
 
   <hr class="divider" />
 
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <!--  ENGLISH                                                -->
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <div id="english">
+  <!-- ENGLISH -->
+  <div id="english" lang="en">
 
-    <h2>1. Preamble and Data Controller Identity</h2>
-    <p>This privacy policy governs the processing of personal data in connection with the use of the mobile application <strong style="color:#C9A84C">Tenebris</strong> (hereinafter "the App").</p>
-    <p>The data controller within the meaning of Regulation (EU) 2016/679 (GDPR) is:</p>
-    <p style="margin-left:20px;">
-      <strong class="label">Studio Tenebris</strong><br>
-      1140 Brussels, Belgium<br>
-      Email: <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a>
-    </p>
-    <p>Tenebris is published by an independent developer acting as a natural person. Any question regarding your personal data may be addressed to the email above.</p>
-
-    <h2>2. Nature of the App — Essential Disclaimer</h2>
+    <p><strong>Last updated: 28 November 2026</strong></p>
+    <p>This page explains, in plain words, what data the Tenebris app uses, where it goes, how long it is kept and how to exercise your rights.</p>
     <div class="disclaimer-box">
-      <p><strong style="color:#C9A84C">Entertainment notice.</strong> Tenebris is a <strong>cultural and esoteric entertainment application</strong>. The content presented (tarot, astrology, runes, oracles, rituals, grimoire, meditations) draws inspiration from historical, mythological and symbolic traditions for recreational and contemplative purposes.</p>
-      <p>The content of the App <strong>does not constitute</strong> medical, psychological, psychiatric, legal, or financial advice, nor any form of professional diagnosis.</p>
-      <p>For any question relating to physical or mental health, law, finance, or any serious personal situation, please consult a qualified and licensed professional.</p>
+      <p><strong style="color:#C9A84C">Entertainment notice.</strong> Tenebris is an <strong>esoteric entertainment app</strong>. Its content (tarot, astrology, runes, oracle, Ouija, rituals, dream interpretation) draws on historical, mythological and symbolic traditions, for recreational purposes. The AI's answers are entertainment texts.</p>
+      <p>This content <strong>is in no way</strong> medical, psychological, legal or financial advice, nor a professional diagnosis.</p>
+      <p>For any question about physical or mental health, law, finance or any serious personal situation, please consult a qualified professional.</p>
     </div>
-    <p><strong class="label">Age rating:</strong> <span class="age-badge">18+</span> &nbsp; The App is intended exclusively for an adult audience.</p>
-
-    <h2>3. Personal Data Collected</h2>
-
-    <h3>3.1 Data stored locally on your device</h3>
-    <p>The following data is stored only on your device via React Native's AsyncStorage system, and <strong>is never transmitted to our servers</strong>:</p>
+    <p><strong class="label">Age rating:</strong> <span class="age-badge">18+</span> &nbsp; The app is for people aged 18 and over only.</p>
+    <h2>1. Who is responsible for your data?</h2>
+    <p><strong>L. Dehaudt (Studio Tenebris)</strong> — independent developer (private individual), 1140 Brussels, Belgium.<br>
+      Contact: <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong></p>
+    <p>Tenebris has no Data Protection Officer; write to the address above with any question.</p>
+    <h2>2. In short</h2>
     <ul>
-      <li>Your app preferences (language, theme)</li>
-      <li>Your date of birth and astrological sign (voluntarily entered for astrology and numerology calculations)</li>
-      <li>Your draw history, favorites and personal notes</li>
-      <li>Your daily usage counters (free draw limits)</li>
+      <li>Tenebris <strong>does not ask you to create an account</strong> or give an email address.</li>
+      <li>Most of your data stays <strong>on your phone</strong>.</li>
+      <li><strong>When you use an AI feature</strong> (oracle, Ouija, Spirit Box, dream interpretation, horoscope, custom ritual, runes, Mirror), the necessary text is sent to our server, then to an artificial intelligence provider (<strong>OpenAI</strong> or <strong>Groq</strong>) to write the answer. To personalise the oracle, this may include your <strong>first name</strong>, your <strong>birth chart</strong>, your <strong>latest questions</strong> and an <strong>excerpt of your latest dreams</strong>.</li>
+      <li><strong>Google Analytics statistics</strong> are turned on <strong>only if you agree</strong>. You can change your mind at any time.</li>
+      <li>No ads are shown in the app. No data is sold.</li>
     </ul>
-    <p>This data can be deleted at any time by uninstalling the App or by using the reset options provided in the settings.</p>
-
-    <h3>3.2 Data transmitted to third-party servers</h3>
+    <h2>3. Data kept only on your phone</h2>
+    <p>This data is stored in the app's memory on your device:</p>
     <ul>
-      <li><strong class="label">Messages sent to the AI Oracle:</strong> the questions you enter in the Oracle, Couples Oracle or Business Oracle are transmitted to our backend server (hosted on Vercel) and then to the Groq API to generate the response. The content of these messages <strong>is not persistently stored</strong>: it transits only for processing and the response is immediately returned to you.</li>
-      <li><strong class="label">IP address:</strong> your IP address is used temporarily to prevent abuse (rate limiting). It is stored as a counter in Upstash Redis and automatically deleted after 24 hours.</li>
-      <li><strong class="label">Pseudonymous device identifier (Ouija):</strong> within the Ouija feature, your app transmits a random device identifier (locally generated UUID) to ensure that a monthly revelation occurs only once per month. The server stores only an opaque flag ("1") associated with this identifier, automatically deleted after 35 days. No name, message, or personal information is retained on this occasion.</li>
-      <li><strong class="label">In-app purchase data:</strong> purchases and subscriptions are managed by RevenueCat, which collects a pseudonymous device identifier and transaction information transmitted by Google Play. We never have access to your banking data or card number.</li>
-      <li><strong class="label">Anonymous sign-in identifier (Firebase Authentication):</strong> at launch, the App creates an anonymous session with Firebase (Google) to secure exchanges with our server. Only a random technical identifier is created; no name, email or phone number is requested.</li>
-      <li><strong class="label">Usage statistics (Google Analytics for Firebase) — only with your consent:</strong> if you accept when asked in the App, the App sends usage data to Google: App opens, screens viewed, completion of a reading (with the reading type), Oracle answers, purchases, as well as technical information (device model, OS version, approximate country), an App instance identifier and the device's advertising identifier. This data is used to understand how the App is used and to measure the effectiveness of our Google Ads campaigns. <strong>The content of your readings and questions is never sent</strong>, and <strong>ad personalisation is disabled</strong>. Without your consent, none of this data is collected. You can change your mind at any time in Settings &gt; Personal data &gt; Statistics.</li>
+      <li>your date and time of birth;</li>
+      <li>your preferences (language, light or dark theme);</li>
+      <li>your history of readings and questions, your favourites;</li>
+      <li>your dream journal;</li>
+      <li>your counters (energy, daily readings), your progress, your scheduled reminders.</li>
     </ul>
-
-    <h2>4. Legal Bases for Processing (GDPR Article 6)</h2>
+    <p>Your <strong>date of birth is never sent</strong>: only the signs calculated from it may be (see section 4).</p>
+    <p><strong>Please note:</strong> some of this data is also sent, in part, when you use the AI (see section 4). And if <strong>Android backup</strong> is turned on on your phone, Android may copy the app's data into your personal Google backup and restore it if you reinstall the app. That backup is managed by Google and by you, not by Tenebris.</p>
+    <h2>4. Data sent when you use the AI</h2>
+    <h3>What is sent</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Feature</th><th>What is sent</th></tr>
+      <tr><td>Oracle</td><td>Your question and the current conversation. <strong>And, to personalise the answer:</strong> your first name (if you entered it), the signs of your birth chart (Sun, Moon, Ascendant, Venus, Mars), your last 5 oracle questions (beginning of each) and your last 3 dreams (title and beginning of the text).</td></tr>
+      <tr><td>Dream interpretation</td><td>The title and the <strong>full text</strong> of the dream.</td></tr>
+      <tr><td>Horoscope</td><td>The signs of your birth chart (without your date of birth) and today's date.</td></tr>
+      <tr><td>Ouija, Spirit Box, card of the day, Yes/No</td><td>Your question and the cards drawn.</td></tr>
+      <tr><td>Custom ritual</td><td>Your intention, the chosen element and moment.</td></tr>
+      <tr><td>Runes</td><td>The runes drawn and the name of the spread.</td></tr>
+      <tr><td>Mirror</td><td>Your first name (if you entered it).</td></tr>
+    </table></div>
+    <p>Along with these texts we also send: the language, the visual theme, your level in the app, and an <strong>anonymous identifier</strong> (see section 5).</p>
+    <p><strong>Tip:</strong> do not write in your questions or dreams anything you would not want to entrust to an online service (health, another person's name, contact details, etc.).</p>
+    <h3>Where it goes</h3>
+    <ol>
+      <li><strong>Our server</strong>, hosted by <strong>Vercel</strong> (United States). It checks that the request comes from the app, then passes the text to the AI. Our code <strong>does not record</strong> the content of your questions; it only records technical error messages.</li>
+      <li><strong>The AI provider</strong> that writes the answer: <strong>OpenAI</strong> (United States) first, <strong>Groq</strong> (United States) as a backup if OpenAI does not respond (or the other way round, depending on our settings).</li>
+    </ol>
+    <h3>How long</h3>
     <ul>
-      <li><strong class="label">Performance of the contract (Art. 6.1.b):</strong> processing of purchases, subscriptions and provision of paid features.</li>
-      <li><strong class="label">Legitimate interest (Art. 6.1.f):</strong> protection against abuse (IP rate limiting), ensuring service stability.</li>
-      <li><strong class="label">Consent (Art. 6.1.a):</strong> voluntary sending of messages to the AI Oracle, entry of your date of birth for astrology, usage statistics and ad measurement (Google Analytics for Firebase). You may withdraw your consent at any time.</li>
+      <li>On our server: the text is not stored; it is only used while the answer is produced.</li>
+      <li>At <strong>Groq</strong>: kept according to Groq's policy (<a href="https://groq.com/privacy-policy" target="_blank" rel="noopener">groq.com/privacy-policy</a>).</li>
+      <li>At <strong>OpenAI</strong>: the data is <strong>not used to train</strong> its models (sharing turned off on our account). OpenAI may keep it for <strong>up to 30 days</strong>, only to detect abuse, and then deletes it (<a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">openai.com/enterprise-privacy</a>).</li>
+      <li>Vercel technical logs (IP address, time, page requested): kept according to Vercel's policy (<a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a>).</li>
     </ul>
-
-    <h2>5. Retention Periods</h2>
+    <h3>Why (legal basis)</h3>
+    <p>To give you the answer you ask for: <strong>performance of the service</strong> (Article 6(1)(b) GDPR).</p>
+    <h2>5. Technical identifiers</h2>
+    <div class="table-wrap"><table>
+      <tr><th>Data</th><th>Purpose</th><th>Where</th><th>Duration</th></tr>
+      <tr><td><strong>Anonymous Firebase identifier</strong>, created automatically on first launch (not an account: no name, no email)</td><td>Prove to our server that the request comes from the app; prevent abuse</td><td>Google Firebase Authentication</td><td>Kept until you ask for it to be deleted by email (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, see section 9)</td></tr>
+      <tr><td><strong>Request counter</strong> linked to this identifier</td><td>Prevent abuse of the server</td><td>Upstash (Redis database)</td><td>Automatically deleted <strong>24 hours</strong> after your last request of the day</td></tr>
+      <tr><td><strong>Monthly Ouija counter</strong> linked to this identifier (no name stored)</td><td>Limit the monthly revelation</td><td>Upstash</td><td>Automatically deleted after <strong>35 days</strong></td></tr>
+      <tr><td><strong>IP address</strong></td><td>Needed for any internet connection</td><td>Every service contacted</td><td>Not stored by our code; see logs above</td></tr>
+      <tr><td><strong>Expo installation identifier</strong></td><td>Download app updates</td><td>Expo (United States)</td><td>Kept according to Expo's policy (<a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a>)</td></tr>
+    </table></div>
+    <p>Legal basis: <strong>legitimate interest</strong> (security and proper operation of the service, Article 6(1)(f) GDPR).</p>
+    <h2>6. Purchases</h2>
+    <p>Purchases and subscriptions go through <strong>Google Play</strong>. They are managed by <strong>RevenueCat</strong> (United States), which receives an <strong>anonymous identifier</strong> and your <strong>purchase history</strong> (product, date, status). We <strong>never</strong> have access to your bank card or your name.</p>
     <ul>
-      <li>Local data on the device: kept as long as the App is installed, deletable at any time by the user.</li>
-      <li>Oracle messages: no persistent retention. Transient processing only.</li>
-      <li>IP rate limiting counters: automatically deleted after 24 hours.</li>
-      <li>Ouija monthly flag (pseudonymous device identifier): automatically deleted after 35 days.</li>
-      <li>Purchase data (RevenueCat / Google Play): retained according to applicable accounting and tax obligations, generally 7 years in Belgium for tax purposes.</li>
-      <li>Usage statistics (Google Analytics): detailed data retained for 2 months (Google Analytics default), after which only aggregated statistics remain.</li>
+      <li>Legal basis: <strong>performance of the contract</strong> (6(1)(b)) and, for accounting records, <strong>legal obligation</strong> (6(1)(c)).</li>
+      <li>Duration: kept according to RevenueCat's policy (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>); accounting and tax records are kept for <strong>the legal accounting and tax retention period (7 to 10 years depending on the document)</strong>.</li>
     </ul>
-
-    <h2>6. Subprocessors and Third-Party Services</h2>
-    <p>We use the following subprocessors to operate the App:</p>
+    <h2>7. Statistics and ad measurement (only with your consent)</h2>
+    <p>After the welcome screens, the app asks whether you accept statistics. <strong>If you refuse, nothing is sent.</strong> You can change your mind at any time in <strong>Settings → Personal data</strong>.</p>
+    <p>If you accept, <strong>Google Analytics for Firebase</strong> receives:</p>
     <ul>
-      <li><strong class="label">RevenueCat</strong> (United States) — Subscription and in-app purchase management. <a href="https://www.revenuecat.com/privacy" target="_blank">Policy</a></li>
-      <li><strong class="label">Groq</strong> (United States) — AI processing of Oracle requests. <a href="https://groq.com/privacy-policy" target="_blank">Policy</a></li>
-      <li><strong class="label">Vercel</strong> (United States) — Serverless backend hosting. <a href="https://vercel.com/legal/privacy-policy" target="_blank">Policy</a></li>
-      <li><strong class="label">Upstash</strong> (United States / EU) — Temporary Redis storage for rate limiting. <a href="https://upstash.com/trust/privacy.pdf" target="_blank">Policy</a></li>
-      <li><strong class="label">Google Play</strong> (United States) — App distribution and payment management. <a href="https://policies.google.com/privacy" target="_blank">Policy</a></li>
-      <li><strong class="label">Google Firebase</strong> (Google Ireland Ltd / Google LLC, EU / United States) — Anonymous sign-in (Firebase Authentication) and, only with your consent, usage statistics and ad measurement (Google Analytics for Firebase, Google Ads). <a href="https://firebase.google.com/support/privacy" target="_blank">Policy</a></li>
+      <li>usage events: app opened, session started, purchase, reading completed (with the type of reading), oracle answer received;</li>
+      <li>technical information: app instance identifier, the device's advertising identifier, device model, Android version, approximate country or region.</li>
     </ul>
-
-    <h2>7. Data Transfers Outside the European Union</h2>
-    <p>As some of our subprocessors are established in the United States, your data may be transferred there. These transfers are framed by mechanisms provided by the GDPR:</p>
+    <p><strong>The content of your readings, questions and dreams is never sent to Google Analytics.</strong></p>
+    <p>This data helps us understand how the app is used and <strong>measure the effectiveness of our Google Ads campaigns</strong> (whether an install coming from an ad led to a reading). <strong>Ad personalisation is always turned off</strong>: your data is not used to show you targeted ads.</p>
     <ul>
-      <li>Adherence to the <strong>EU-US Data Privacy Framework</strong> for eligible subprocessors.</li>
-      <li>Standard contractual clauses adopted by the European Commission.</li>
+      <li>Legal basis: <strong>your consent</strong> (6(1)(a)). Withdrawing it does not affect what was done before.</li>
+      <li>Duration: detailed events are kept for <strong>2 months</strong>; data linked to the user identifier for <strong>14 months</strong>, a period that restarts each time you use the app again.</li>
     </ul>
-    <p>No data is transferred to countries that do not have an adequate level of protection.</p>
-
-    <h2>8. Your Rights (GDPR)</h2>
-    <p>Under the GDPR, you have the following rights regarding your personal data:</p>
+    <h2>8. List of service providers</h2>
+    <div class="table-wrap"><table>
+      <tr><th>Provider</th><th>Role</th><th>Country</th></tr>
+      <tr><td>Vercel Inc.</td><td>Hosting of our server</td><td>United States (server in Washington, D.C., region iad1)</td></tr>
+      <tr><td>OpenAI</td><td>Artificial intelligence (answers)</td><td>United States</td></tr>
+      <tr><td>Groq Inc.</td><td>Artificial intelligence (answers)</td><td>United States</td></tr>
+      <tr><td>Upstash Inc.</td><td>Anti-abuse counters</td><td>United States (company); location according to Upstash's policy (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
+      <tr><td>Google (Firebase Authentication)</td><td>Anonymous identifier</td><td>United States / Ireland</td></tr>
+      <tr><td>Google (Analytics for Firebase, Google Ads)</td><td>Statistics and ad measurement, <strong>with consent</strong></td><td>United States / Ireland</td></tr>
+      <tr><td>Google Play</td><td>App distribution, payments</td><td>United States / Ireland</td></tr>
+      <tr><td>RevenueCat Inc.</td><td>Purchase management</td><td>United States</td></tr>
+      <tr><td>Expo (650 Industries Inc.)</td><td>App updates</td><td>United States</td></tr>
+    </table></div>
+    <p>These providers process data on our behalf. <strong>No data is sold.</strong></p>
+    <h3>Transfers outside the European Union</h3>
+    <p>Some of your data is transferred <strong>outside the European Union, to the United States</strong>, in particular:</p>
     <ul>
-      <li><strong class="label">Right of access</strong> — obtain confirmation of processing and a copy of your data.</li>
-      <li><strong class="label">Right to rectification</strong> — have inaccurate data corrected.</li>
-      <li><strong class="label">Right to erasure</strong> ("right to be forgotten") — request deletion of your data.</li>
-      <li><strong class="label">Right to restriction</strong> of processing.</li>
-      <li><strong class="label">Right to portability</strong> — receive your data in a structured format.</li>
-      <li><strong class="label">Right to object</strong> to processing based on legitimate interest.</li>
-      <li><strong class="label">Right to withdraw consent</strong> at any time.</li>
-      <li><strong class="label">Right to define directives</strong> regarding the fate of your data after your death.</li>
+      <li>to <strong>Vercel</strong>: our server is located in Washington, D.C. (United States); everything the app sends to the AI passes through it;</li>
+      <li>to <strong>OpenAI</strong>: the text needed to write the AI's answer;</li>
+      <li>and to the other US providers in the list above (Groq, Google, RevenueCat, Expo).</li>
     </ul>
-    <p>To exercise any of these rights, contact us at <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a>. We undertake to respond within a maximum of one month in accordance with Article 12 of the GDPR.</p>
-
-    <h2>9. Complaint to a Supervisory Authority</h2>
-    <p>If you consider that the processing of your personal data does not comply with the GDPR, you have the right to lodge a complaint with the competent supervisory authority:</p>
-    <p style="margin-left:20px;">
-      <strong class="label">Data Protection Authority (DPA)</strong><br>
-      Rue de la Presse 35, 1000 Brussels, Belgium<br>
-      Phone: +32 (0)2 274 48 00<br>
-      Email: <a href="mailto:contact@apd-gba.be">contact@apd-gba.be</a><br>
-      Web: <a href="https://www.autoriteprotectiondonnees.be" target="_blank">autoriteprotectiondonnees.be</a>
-    </p>
-
-    <h2>10. Data Concerning Minors</h2>
-    <p>Tenebris is exclusively intended for an <strong>adult audience aged 18 or over</strong>. We do not knowingly collect personal data from minors. If you are a parent or guardian and become aware that a minor has provided us with data, please contact us so that we may proceed with immediate deletion.</p>
-
-    <h2>11. Data Security</h2>
-    <p>Communications between the App and our servers are encrypted via HTTPS/TLS. API keys and secrets are stored in secure environment variables and are never exposed in the App's code. Backend access is restricted and controlled.</p>
-    <p>As no system is invulnerable, we cannot guarantee absolute security. In the event of a data breach affecting your rights, we will notify you in accordance with GDPR obligations.</p>
-
-    <h2>12. Cookies and Trackers</h2>
-    <p>The mobile App <strong>does not use cookies</strong>.</p>
-    <p>It includes the Google Analytics for Firebase SDK, which <strong>remains disabled until you give your consent</strong>. You are asked once, with two equally prominent buttons ("Accept" / "Decline"). If you accept, the App instance identifier and the device's advertising identifier are used to measure App usage and the effectiveness of our ads. <strong>No data is used to show you personalised ads.</strong></p>
-    <p>You can withdraw your consent at any time in Settings &gt; Personal data &gt; Statistics, and reset the advertising identifier in your device's Google settings.</p>
-
-    <h2>13. Policy Modifications</h2>
-    <p>This policy may evolve over time. The version in force is always the one published at this page's address. The last update date appears at the bottom of this document. In the event of substantial modification, a notification may be displayed in the App.</p>
-
-    <h2>14. Contact</h2>
-    <p>For any question regarding this privacy policy or your personal data:</p>
-    <p style="margin-left:20px;">
-      Email: <a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a><br>
-      Mail: Studio Tenebris, 1140 Brussels, Belgium
-    </p>
+    <p>Depending on the provider, these transfers rely on <strong>Data Privacy Framework certification</strong> (EU–US framework, Article 45 GDPR) or on the European Commission's <strong>Standard Contractual Clauses</strong> (Article 46 GDPR). You can ask us for more information about these safeguards at <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>.</p>
+    <h2>9. Your rights</h2>
+    <p>At any time, you can:</p>
+    <ul>
+      <li><strong>access</strong> your data and get a copy;</li>
+      <li>have it <strong>corrected</strong>;</li>
+      <li>have it <strong>erased</strong>;</li>
+      <li><strong>restrict</strong> its use;</li>
+      <li><strong>object</strong> to its use based on legitimate interest;</li>
+      <li><strong>receive</strong> it in a readable format (portability);</li>
+      <li><strong>withdraw your consent</strong> to statistics (Settings).</li>
+    </ul>
+    <h3>What you can do yourself, in the app</h3>
+    <ul>
+      <li><strong>Settings → Clear data</strong>: deletes your first name and birth chart.</li>
+      <li><strong>Settings → Clear history</strong>: deletes the history of your readings.</li>
+      <li><strong>Dream journal</strong>: delete your dreams.</li>
+      <li><strong>Settings → Personal data</strong> (statistics): turns off Google Analytics.</li>
+      <li><strong>Uninstalling the app</strong> deletes the data on the phone (except a possible copy in your Android backup, see section 3).</li>
+    </ul>
+    <h3>By email</h3>
+    <p>Write to <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>. We reply within <strong>one month</strong> (extendable by two months for a complex request; we will let you know).</p>
+    <p>Since Tenebris has no accounts, we know neither your name nor your email: we can only find data linked to your anonymous identifier if you help us identify it. Anti-abuse counters delete themselves (24 hours and 35 days).</p>
+    <h3>Complaint</h3>
+    <p>If you believe your rights are not respected, you can lodge a complaint with the <strong>Data Protection Authority</strong> (Belgium):<br>
+      Rue de la Presse 35, 1000 Brussels — <a href="mailto:contact@apd-gba.be">contact@apd-gba.be</a> — <a href="https://www.dataprotectionauthority.be" target="_blank" rel="noopener">www.dataprotectionauthority.be</a><br>
+      If you live in another EU country, you can also contact the authority in your country.</p>
+    <h2>10. Security</h2>
+    <p>All communications between the app and the servers are <strong>encrypted (HTTPS)</strong>. Access to our server is restricted to the app. No system is invulnerable; in the event of a data breach that puts you at risk, we will inform you as required by the GDPR.</p>
+    <h2>11. Minors</h2>
+    <p>Tenebris is for people aged <strong>18 and over</strong>. We do not knowingly collect data from minors. If you think a minor is using the app, please write to us.</p>
+    <h2>12. Automated decisions</h2>
+    <p>The AI's answers are entertainment texts. No decision with a legal or similarly significant effect on you is made automatically.</p>
+    <h2>13. Changes</h2>
+    <p>We will update this page if the app changes. The date at the top shows the latest version. In case of an important change, we will let you know in the app.</p>
 
   </div>
 
-  <p class="updated">Dernière mise à jour · Last updated: November 20, 2026</p>
+  <hr class="divider" />
+
+  <!-- ESPAÑOL -->
+  <div id="espanol" lang="es">
+
+    <p><strong>Última actualización: 28 de noviembre de 2026</strong></p>
+    <p>Esta página explica, con palabras sencillas, qué datos utiliza la aplicación Tenebris, adónde van, cuánto tiempo se conservan y cómo ejercer tus derechos.</p>
+    <div class="disclaimer-box">
+      <p><strong style="color:#C9A84C">Aviso de entretenimiento.</strong> Tenebris es una aplicación de <strong>entretenimiento esotérico</strong>. Sus contenidos (tarot, astrología, runas, oráculo, Ouija, rituales, interpretación de sueños) se inspiran en tradiciones históricas, mitológicas y simbólicas, con fines recreativos. Las respuestas de la IA son textos de entretenimiento.</p>
+      <p>Estos contenidos <strong>no son en ningún caso</strong> consejos médicos, psicológicos, jurídicos ni financieros, ni un diagnóstico profesional.</p>
+      <p>Para cualquier cuestión de salud física o mental, derecho, finanzas o cualquier situación personal seria, consulta a un profesional cualificado.</p>
+    </div>
+    <p><strong class="label">Clasificación por edad:</strong> <span class="age-badge">18+</span> &nbsp; La aplicación está reservada a personas de 18 años o más.</p>
+    <h2>1. ¿Quién es responsable de tus datos?</h2>
+    <p><strong>L. Dehaudt (Studio Tenebris)</strong> — desarrollador independiente (persona física), 1140 Bruselas, Bélgica.<br>
+      Contacto: <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong></p>
+    <p>Tenebris no tiene delegado de protección de datos; escribe a la dirección anterior para cualquier pregunta.</p>
+    <h2>2. En resumen</h2>
+    <ul>
+      <li>Tenebris <strong>no te pide crear una cuenta</strong> ni dar un correo electrónico.</li>
+      <li>La mayoría de tus datos se quedan <strong>en tu teléfono</strong>.</li>
+      <li><strong>Cuando usas una función de IA</strong> (oráculo, Ouija, Spirit Box, interpretación de sueños, horóscopo, ritual personalizado, runas, Espejo), el texto necesario se envía a nuestro servidor y luego a un proveedor de inteligencia artificial (<strong>OpenAI</strong> o <strong>Groq</strong>) para redactar la respuesta. Para personalizar el oráculo, este envío puede incluir tu <strong>nombre</strong>, tu <strong>carta astral</strong>, tus <strong>últimas preguntas</strong> y un <strong>extracto de tus últimos sueños</strong>.</li>
+      <li>Las <strong>estadísticas de Google Analytics</strong> solo se activan <strong>si aceptas</strong>. Puedes cambiar de opinión en cualquier momento.</li>
+      <li>La aplicación no muestra publicidad. No se vende ningún dato.</li>
+    </ul>
+    <h2>3. Datos guardados solo en tu teléfono</h2>
+    <p>Estos datos se guardan en la memoria de la aplicación, en tu dispositivo:</p>
+    <ul>
+      <li>tu fecha y hora de nacimiento;</li>
+      <li>tus preferencias (idioma, tema claro u oscuro);</li>
+      <li>tu historial de tiradas y preguntas, tus favoritos;</li>
+      <li>tu diario de sueños;</li>
+      <li>tus contadores (energía, tiradas del día), tu progreso, tus recordatorios programados.</li>
+    </ul>
+    <p>Tu <strong>fecha de nacimiento nunca se envía</strong>: solo pueden enviarse los signos calculados a partir de ella (ver punto 4).</p>
+    <p><strong>Atención:</strong> algunos de estos datos también se envían, en parte, cuando usas la IA (ver punto 4). Y si la <strong>copia de seguridad de Android</strong> está activada en tu teléfono, Android puede copiar los datos de la aplicación en tu copia de seguridad personal de Google y restaurarlos si reinstalas la aplicación. Esa copia la gestionan Google y tú, no Tenebris.</p>
+    <h2>4. Datos enviados cuando usas la IA</h2>
+    <h3>Qué se envía</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Función</th><th>Qué se envía</th></tr>
+      <tr><td>Oráculo</td><td>Tu pregunta y la conversación en curso. <strong>Y, para personalizar la respuesta:</strong> tu nombre (si lo indicaste), los signos de tu carta astral (Sol, Luna, Ascendente, Venus, Marte), tus 5 últimas preguntas al oráculo (comienzo de cada una) y tus 3 últimos sueños (título y comienzo del texto).</td></tr>
+      <tr><td>Interpretación de un sueño</td><td>El título y el <strong>texto completo</strong> del sueño.</td></tr>
+      <tr><td>Horóscopo</td><td>Los signos de tu carta astral (sin tu fecha de nacimiento) y la fecha del día.</td></tr>
+      <tr><td>Ouija, Spirit Box, carta del día, Sí/No</td><td>Tu pregunta y las cartas sacadas.</td></tr>
+      <tr><td>Ritual personalizado</td><td>Tu intención, el elemento y el momento elegidos.</td></tr>
+      <tr><td>Runas</td><td>Las runas sacadas y el nombre de la tirada.</td></tr>
+      <tr><td>Espejo</td><td>Tu nombre (si lo indicaste).</td></tr>
+    </table></div>
+    <p>Con estos textos también se envían: el idioma, el tema visual, tu nivel en la aplicación y un <strong>identificador anónimo</strong> (ver punto 5).</p>
+    <p><strong>Consejo:</strong> no escribas en tus preguntas o sueños información que no quieras confiar a un servicio en línea (salud, nombre de otra persona, datos de contacto, etc.).</p>
+    <h3>Adónde va</h3>
+    <ol>
+      <li><strong>Nuestro servidor</strong>, alojado por <strong>Vercel</strong> (Estados Unidos). Comprueba que la solicitud viene de la aplicación y luego transmite el texto a la IA. Nuestro código <strong>no registra</strong> el contenido de tus preguntas; solo registra mensajes de error técnicos.</li>
+      <li><strong>El proveedor de IA</strong> que redacta la respuesta: <strong>OpenAI</strong> (Estados Unidos) en primer lugar, <strong>Groq</strong> (Estados Unidos) como respaldo si OpenAI no responde (o al revés, según nuestra configuración).</li>
+    </ol>
+    <h3>Cuánto tiempo</h3>
+    <ul>
+      <li>En nuestro servidor: el texto no se almacena; solo se usa mientras se produce la respuesta.</li>
+      <li>En <strong>Groq</strong>: se conservan según la política de Groq (<a href="https://groq.com/privacy-policy" target="_blank" rel="noopener">groq.com/privacy-policy</a>).</li>
+      <li>En <strong>OpenAI</strong>: los datos <strong>no se usan para entrenar</strong> sus modelos (compartición desactivada en nuestra cuenta). OpenAI puede conservarlos <strong>hasta 30 días</strong>, solo para detectar abusos, y después los borra (<a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">openai.com/enterprise-privacy</a>).</li>
+      <li>Registros técnicos de Vercel (dirección IP, hora, página solicitada): se conservan según la política de Vercel (<a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a>).</li>
+    </ul>
+    <h3>Por qué (base jurídica)</h3>
+    <p>Para darte la respuesta que pides: <strong>ejecución del servicio</strong> (artículo 6.1.b del RGPD).</p>
+    <h2>5. Identificadores técnicos</h2>
+    <div class="table-wrap"><table>
+      <tr><th>Dato</th><th>Para qué sirve</th><th>Dónde</th><th>Duración</th></tr>
+      <tr><td><strong>Identificador anónimo de Firebase</strong>, creado automáticamente en el primer inicio (no es una cuenta: sin nombre, sin correo)</td><td>Demostrar a nuestro servidor que la solicitud viene de la aplicación; limitar abusos</td><td>Google Firebase Authentication</td><td>Se conserva hasta que pidas su borrado por correo electrónico (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, ver punto 9)</td></tr>
+      <tr><td><strong>Contador de solicitudes</strong> vinculado a este identificador</td><td>Impedir el uso abusivo del servidor</td><td>Upstash (base Redis)</td><td>Se borra automáticamente <strong>24 horas</strong> después de tu última solicitud del día</td></tr>
+      <tr><td><strong>Contador mensual de la Ouija</strong> vinculado a este identificador (no se guarda ningún nombre)</td><td>Limitar la revelación mensual</td><td>Upstash</td><td>Se borra automáticamente a los <strong>35 días</strong></td></tr>
+      <tr><td><strong>Dirección IP</strong></td><td>Necesaria para cualquier conexión a internet</td><td>Cada servicio contactado</td><td>No almacenada por nuestro código; ver registros arriba</td></tr>
+      <tr><td><strong>Identificador de instalación de Expo</strong></td><td>Descargar las actualizaciones de la aplicación</td><td>Expo (Estados Unidos)</td><td>Se conserva según la política de Expo (<a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a>)</td></tr>
+    </table></div>
+    <p>Base jurídica: <strong>interés legítimo</strong> (seguridad y buen funcionamiento del servicio, artículo 6.1.f del RGPD).</p>
+    <h2>6. Compras</h2>
+    <p>Las compras y suscripciones pasan por <strong>Google Play</strong>. Las gestiona <strong>RevenueCat</strong> (Estados Unidos), que recibe un <strong>identificador anónimo</strong> y tu <strong>historial de compras</strong> (producto, fecha, estado). <strong>Nunca</strong> tenemos acceso a tu tarjeta bancaria ni a tu nombre.</p>
+    <ul>
+      <li>Base jurídica: <strong>ejecución del contrato</strong> (6.1.b) y, para los documentos contables, <strong>obligación legal</strong> (6.1.c).</li>
+      <li>Duración: se conserva según la política de RevenueCat (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>); los documentos contables y fiscales se guardan durante <strong>el plazo legal de conservación contable y fiscal (de 7 a 10 años según el documento)</strong>.</li>
+    </ul>
+    <h2>7. Estadísticas y medición publicitaria (solo con tu consentimiento)</h2>
+    <p>Después de la bienvenida, la aplicación te pregunta si aceptas las estadísticas. <strong>Si te niegas, no se envía nada.</strong> Puedes cambiar de opinión en cualquier momento en <strong>Ajustes → Datos personales</strong>.</p>
+    <p>Si aceptas, <strong>Google Analytics for Firebase</strong> recibe:</p>
+    <ul>
+      <li>eventos de uso: apertura de la aplicación, inicio de sesión, compra, tirada completada (con el tipo de tirada), respuesta del oráculo recibida;</li>
+      <li>información técnica: identificador de instancia de la aplicación, identificador publicitario del dispositivo, modelo del dispositivo, versión de Android, país o región aproximados.</li>
+    </ul>
+    <p><strong>El contenido de tus tiradas, preguntas y sueños nunca se envía a Google Analytics.</strong></p>
+    <p>Estos datos sirven para entender el uso de la aplicación y <strong>medir la eficacia de nuestras campañas de Google Ads</strong> (saber si una instalación procedente de un anuncio llevó a una tirada). La <strong>personalización publicitaria está siempre desactivada</strong>: tus datos no se usan para mostrarte anuncios dirigidos.</p>
+    <ul>
+      <li>Base jurídica: <strong>tu consentimiento</strong> (6.1.a). Retirarlo no afecta a lo realizado antes.</li>
+      <li>Duración: los eventos detallados se conservan <strong>2 meses</strong>; los datos vinculados al identificador de usuario, <strong>14 meses</strong>, plazo que vuelve a empezar cada vez que usas de nuevo la aplicación.</li>
+    </ul>
+    <h2>8. Lista de proveedores</h2>
+    <div class="table-wrap"><table>
+      <tr><th>Proveedor</th><th>Función</th><th>País</th></tr>
+      <tr><td>Vercel Inc.</td><td>Alojamiento de nuestro servidor</td><td>Estados Unidos (servidor en Washington D. C., región iad1)</td></tr>
+      <tr><td>OpenAI</td><td>Inteligencia artificial (respuestas)</td><td>Estados Unidos</td></tr>
+      <tr><td>Groq Inc.</td><td>Inteligencia artificial (respuestas)</td><td>Estados Unidos</td></tr>
+      <tr><td>Upstash Inc.</td><td>Contadores antiabuso</td><td>Estados Unidos (empresa); ubicación según la política de Upstash (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
+      <tr><td>Google (Firebase Authentication)</td><td>Identificador anónimo</td><td>Estados Unidos / Irlanda</td></tr>
+      <tr><td>Google (Analytics for Firebase, Google Ads)</td><td>Estadísticas y medición publicitaria, <strong>con consentimiento</strong></td><td>Estados Unidos / Irlanda</td></tr>
+      <tr><td>Google Play</td><td>Distribución de la aplicación, pagos</td><td>Estados Unidos / Irlanda</td></tr>
+      <tr><td>RevenueCat Inc.</td><td>Gestión de compras</td><td>Estados Unidos</td></tr>
+      <tr><td>Expo (650 Industries Inc.)</td><td>Actualizaciones de la aplicación</td><td>Estados Unidos</td></tr>
+    </table></div>
+    <p>Estos proveedores tratan los datos por nuestra cuenta. <strong>No se vende ningún dato.</strong></p>
+    <h3>Transferencias fuera de la Unión Europea</h3>
+    <p>Algunos de tus datos se transfieren <strong>fuera de la Unión Europea, a Estados Unidos</strong>, en particular:</p>
+    <ul>
+      <li>a <strong>Vercel</strong>: nuestro servidor está en Washington D. C. (Estados Unidos); todo lo que la aplicación envía a la IA pasa por él;</li>
+      <li>a <strong>OpenAI</strong>: el texto necesario para redactar la respuesta de la IA;</li>
+      <li>y a los demás proveedores estadounidenses de la lista anterior (Groq, Google, RevenueCat, Expo).</li>
+    </ul>
+    <p>Según el proveedor, estas transferencias se basan en la <strong>certificación Data Privacy Framework</strong> (marco UE-EE. UU., artículo 45 del RGPD) o en las <strong>cláusulas contractuales tipo</strong> de la Comisión Europea (artículo 46 del RGPD). Puedes pedirnos más información sobre estas garantías en <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>.</p>
+    <h2>9. Tus derechos</h2>
+    <p>En cualquier momento puedes:</p>
+    <ul>
+      <li><strong>acceder</strong> a tus datos y obtener una copia;</li>
+      <li>hacer que se <strong>corrijan</strong>;</li>
+      <li>hacer que se <strong>borren</strong>;</li>
+      <li><strong>limitar</strong> su uso;</li>
+      <li><strong>oponerte</strong> a su uso basado en el interés legítimo;</li>
+      <li><strong>recibirlos</strong> en un formato legible (portabilidad);</li>
+      <li><strong>retirar tu consentimiento</strong> a las estadísticas (Ajustes).</li>
+    </ul>
+    <h3>Lo que puedes hacer tú mismo en la aplicación</h3>
+    <ul>
+      <li><strong>Ajustes → Borrar datos</strong>: borra tu nombre y tu carta natal.</li>
+      <li><strong>Ajustes → Vaciar el historial</strong>: borra el historial de tus consultas.</li>
+      <li><strong>Diario de sueños</strong>: borra tus sueños.</li>
+      <li><strong>Ajustes → Datos personales</strong> (estadísticas): desactiva Google Analytics.</li>
+      <li><strong>Desinstalar la aplicación</strong> borra los datos del teléfono (salvo una posible copia en tu copia de seguridad de Android, ver punto 3).</li>
+    </ul>
+    <h3>Por correo electrónico</h3>
+    <p>Escribe a <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>. Respondemos en el plazo de <strong>un mes</strong> (prorrogable dos meses para una solicitud compleja; te avisaremos).</p>
+    <p>Como Tenebris no usa cuentas, no conocemos ni tu nombre ni tu correo: solo podemos encontrar datos vinculados a tu identificador anónimo si nos ayudas a identificarlo. Los contadores antiabuso se borran solos (24 horas y 35 días).</p>
+    <h3>Reclamación</h3>
+    <p>Si consideras que no se respetan tus derechos, puedes presentar una reclamación ante la <strong>Autoridad de Protección de Datos</strong> de Bélgica (Autorité de protection des données):<br>
+      Rue de la Presse 35, 1000 Bruselas — <a href="mailto:contact@apd-gba.be">contact@apd-gba.be</a> — <a href="https://www.autoriteprotectiondonnees.be" target="_blank" rel="noopener">www.autoriteprotectiondonnees.be</a><br>
+      Si vives en otro país de la Unión Europea (por ejemplo, en España, la Agencia Española de Protección de Datos), también puedes dirigirte a la autoridad de tu país.</p>
+    <h2>10. Seguridad</h2>
+    <p>Todas las comunicaciones entre la aplicación y los servidores están <strong>cifradas (HTTPS)</strong>. El acceso a nuestro servidor está reservado a la aplicación. Ningún sistema es invulnerable; en caso de una brecha de datos que suponga un riesgo para ti, te informaremos como exige el RGPD.</p>
+    <h2>11. Menores</h2>
+    <p>Tenebris está reservada a personas de <strong>18 años o más</strong>. No recopilamos a sabiendas datos de menores. Si crees que un menor usa la aplicación, escríbenos.</p>
+    <h2>12. Decisiones automatizadas</h2>
+    <p>Las respuestas de la IA son textos de entretenimiento. No se toma automáticamente ninguna decisión con efectos jurídicos o significativos para ti.</p>
+    <h2>13. Cambios</h2>
+    <p>Actualizaremos esta página si la aplicación cambia. La fecha en la parte superior indica la última versión. En caso de un cambio importante, te avisaremos en la aplicación.</p>
+
+  </div>
+
+  <p class="updated">Dernière mise à jour · Last updated · Última actualización : 28/11/2026</p>
 
 </div>
 </body>
