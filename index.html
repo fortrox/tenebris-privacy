@@ -125,7 +125,7 @@
       <li>Tenebris <strong>ne vous demande pas de créer de compte</strong>, ni d'adresse e-mail.</li>
       <li>La plupart de vos données restent <strong>sur votre téléphone</strong>.</li>
       <li><strong>Quand vous utilisez une fonction d'IA</strong> (oracle, Ouija, Spirit Box, interprétation de rêve, horoscope, rituel personnalisé, runes, Miroir), le texte nécessaire est envoyé à notre serveur, puis à un fournisseur d'intelligence artificielle (<strong>OpenAI</strong>, <strong>Mistral AI</strong> ou <strong>Groq</strong>) pour écrire la réponse. Pour personnaliser l'oracle, cet envoi peut inclure votre <strong>prénom</strong>, votre <strong>thème astral</strong>, vos <strong>dernières questions</strong> et un <strong>extrait de vos derniers rêves</strong>.</li>
-      <li>Les <strong>statistiques Google Analytics</strong> ne sont activées <strong>que si vous acceptez</strong>. Vous pouvez changer d'avis à tout moment.</li>
+      <li>Les <strong>statistiques Google Analytics</strong> et les <strong>rapports de plantage Firebase Crashlytics</strong> ne sont activés <strong>que si vous acceptez</strong>. Vous pouvez changer d'avis à tout moment.</li>
       <li>Aucune publicité n'est affichée dans l'application. Aucune donnée n'est vendue.</li>
     </ul>
     <h2>3. Données gardées uniquement sur votre téléphone</h2>
@@ -171,11 +171,12 @@
     <h2>5. Identifiants techniques</h2>
     <div class="table-wrap"><table>
       <tr><th>Donnée</th><th>À quoi elle sert</th><th>Chez qui</th><th>Durée</th></tr>
-      <tr><td><strong>Identifiant anonyme Firebase</strong>, créé automatiquement au premier lancement (ce n'est pas un compte : pas de nom, pas d'e-mail)</td><td>Prouver à notre serveur que la demande vient de l'application ; limiter les abus</td><td>Google Firebase Authentication</td><td>Conservé jusqu'à ce que vous demandiez son effacement par e-mail (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, voir point 9)</td></tr>
+      <tr><td><strong>Identifiant anonyme Firebase</strong>, créé automatiquement au premier lancement (ce n'est pas un compte : pas de nom, pas d'e-mail)</td><td>Prouver à notre serveur que la demande vient de l'application ; limiter les abus</td><td>Google Firebase Authentication</td><td>Supprimé par <strong>Paramètres → Effacer toutes mes données</strong>, ou sur demande par e-mail (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, voir point 9)</td></tr>
       <tr><td><strong>Compteur de demandes</strong> lié à cet identifiant</td><td>Empêcher l'usage abusif du serveur</td><td>Upstash (base Redis)</td><td>Effacé automatiquement <strong>24 heures</strong> après votre dernière demande de la journée</td></tr>
       <tr><td><strong>Compteur mensuel de la Ouija</strong> lié à cet identifiant (aucun prénom stocké)</td><td>Limiter la révélation mensuelle</td><td>Upstash</td><td>Effacé automatiquement après <strong>35 jours</strong></td></tr>
       <tr><td><strong>Adresse IP</strong></td><td>Nécessaire à toute connexion internet</td><td>Chaque service contacté</td><td>Non stockée par notre code ; voir journaux ci-dessus</td></tr>
       <tr><td><strong>Identifiant d'installation Expo</strong></td><td>Télécharger les mises à jour de l'application</td><td>Expo (États-Unis)</td><td>Conservé selon la politique d'Expo (<a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a>)</td></tr>
+      <tr><td><strong>Jeton Firebase App Check</strong> (vérification Google Play Integrity) : il atteste que l'application est authentique (non modifiée) ; il ne contient ni votre nom, ni vos questions, ni rien de ce que vous saisissez</td><td>Vérifier que les demandes viennent bien de l'application authentique (protection contre les copies modifiées et les robots) ; nécessaire au fonctionnement, sans consentement</td><td>Google (Firebase App Check, Google Play Integrity)</td><td>Jeton valable <strong>7 jours au plus</strong>, non conservé par Firebase (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>) ; vérification Play Integrity selon la politique de Google (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>)</td></tr>
     </table></div>
     <p>Base légale : <strong>intérêt légitime</strong> (sécurité et bon fonctionnement du service, article 6.1.f du RGPD).</p>
     <h2>6. Achats</h2>
@@ -197,6 +198,14 @@
       <li>Base légale : <strong>votre consentement</strong> (6.1.a). Le retirer n'affecte pas ce qui a été fait avant.</li>
       <li>Durée : les événements détaillés sont conservés <strong>2 mois</strong> ; les données liées à l'identifiant utilisateur <strong>14 mois</strong>, délai qui repart à chaque nouvelle utilisation de l'application.</li>
     </ul>
+    <h3>Rapports de plantage (Firebase Crashlytics)</h3>
+    <p>Avec <strong>le même accord</strong>, si l'application plante, <strong>Firebase Crashlytics</strong> (Google) reçoit un rapport : modèle d'appareil, version d'Android et de l'application, nom de l'écran concerné, trace technique de l'erreur et un identifiant d'installation Crashlytics. <strong>Aucun contenu personnel</strong> (questions, rêves, tirages, prénom) n'y est joint.</p>
+    <ul>
+      <li><strong>Sans votre accord, aucun rapport n'est envoyé.</strong> Les rapports enregistrés sur le téléphone avant votre accord sont supprimés au moment où vous acceptez.</li>
+      <li>Si vous refusez ensuite (<strong>Paramètres → Données personnelles</strong>), l'envoi est coupé. <strong>Paramètres → Effacer toutes mes données</strong> le coupe aussi et supprime les rapports pas encore envoyés.</li>
+      <li>Finalité : corriger les bugs. Base légale : <strong>votre consentement</strong> (6.1.a).</li>
+      <li>Durée : conservés <strong>90 jours</strong> par Google, selon sa politique (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>).</li>
+    </ul>
     <h2>8. Liste des prestataires</h2>
     <div class="table-wrap"><table>
       <tr><th>Prestataire</th><th>Rôle</th><th>Pays</th></tr>
@@ -207,6 +216,8 @@
       <tr><td>Upstash Inc.</td><td>Compteurs anti-abus</td><td>États-Unis (société) ; localisation selon la politique d'Upstash (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
       <tr><td>Google (Firebase Authentication)</td><td>Identifiant anonyme</td><td>États-Unis / Irlande</td></tr>
       <tr><td>Google (Analytics for Firebase, Google Ads)</td><td>Statistiques et mesure publicitaire, <strong>avec accord</strong></td><td>États-Unis / Irlande</td></tr>
+      <tr><td>Google (Firebase Crashlytics)</td><td>Rapports de plantage, <strong>avec accord</strong></td><td>États-Unis / Irlande</td></tr>
+      <tr><td>Google (Firebase App Check, Google Play Integrity)</td><td>Vérification de l'authenticité de l'application</td><td>États-Unis / Irlande</td></tr>
       <tr><td>Google Play</td><td>Distribution de l'application, paiements</td><td>États-Unis / Irlande</td></tr>
       <tr><td>RevenueCat Inc.</td><td>Gestion des achats</td><td>États-Unis</td></tr>
       <tr><td>Expo (650 Industries Inc.)</td><td>Mises à jour de l'application</td><td>États-Unis</td></tr>
@@ -234,10 +245,11 @@
     </ul>
     <h3>Ce que vous pouvez faire vous-même, dans l'application</h3>
     <ul>
+      <li><strong>Paramètres → Effacer toutes mes données</strong> : efface <strong>tout ce que l'application garde sur le téléphone</strong> (profil, rêves, historique, réglages, progression, rappels), supprime l'identifiant anonyme Firebase, coupe les statistiques et les rapports de plantage, puis redémarre l'application. Votre <strong>abonnement n'est pas effacé</strong> : il reste lié à votre compte Google Play (bouton « Restaurer »).</li>
       <li><strong>Paramètres → Effacer les données</strong> : supprime votre prénom et votre thème natal.</li>
       <li><strong>Paramètres → Vider l'historique</strong> : supprime l'historique de vos consultations.</li>
       <li><strong>Journal de rêves</strong> : supprimez vos rêves.</li>
-      <li><strong>Paramètres → Données personnelles</strong> (statistiques) : coupe Google Analytics.</li>
+      <li><strong>Paramètres → Données personnelles</strong> (statistiques) : coupe Google Analytics et Firebase Crashlytics.</li>
       <li><strong>Désinstaller l'application</strong> supprime les données du téléphone (sauf copie éventuelle dans votre sauvegarde Android, voir point 3).</li>
     </ul>
     <h3>Par e-mail</h3>
@@ -280,7 +292,7 @@
       <li>Tenebris <strong>does not ask you to create an account</strong> or give an email address.</li>
       <li>Most of your data stays <strong>on your phone</strong>.</li>
       <li><strong>When you use an AI feature</strong> (oracle, Ouija, Spirit Box, dream interpretation, horoscope, custom ritual, runes, Mirror), the necessary text is sent to our server, then to an artificial intelligence provider (<strong>OpenAI</strong>, <strong>Mistral AI</strong> or <strong>Groq</strong>) to write the answer. To personalise the oracle, this may include your <strong>first name</strong>, your <strong>birth chart</strong>, your <strong>latest questions</strong> and an <strong>excerpt of your latest dreams</strong>.</li>
-      <li><strong>Google Analytics statistics</strong> are turned on <strong>only if you agree</strong>. You can change your mind at any time.</li>
+      <li><strong>Google Analytics statistics</strong> and <strong>Firebase Crashlytics crash reports</strong> are turned on <strong>only if you agree</strong>. You can change your mind at any time.</li>
       <li>No ads are shown in the app. No data is sold.</li>
     </ul>
     <h2>3. Data kept only on your phone</h2>
@@ -326,11 +338,12 @@
     <h2>5. Technical identifiers</h2>
     <div class="table-wrap"><table>
       <tr><th>Data</th><th>Purpose</th><th>Where</th><th>Duration</th></tr>
-      <tr><td><strong>Anonymous Firebase identifier</strong>, created automatically on first launch (not an account: no name, no email)</td><td>Prove to our server that the request comes from the app; prevent abuse</td><td>Google Firebase Authentication</td><td>Kept until you ask for it to be deleted by email (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, see section 9)</td></tr>
+      <tr><td><strong>Anonymous Firebase identifier</strong>, created automatically on first launch (not an account: no name, no email)</td><td>Prove to our server that the request comes from the app; prevent abuse</td><td>Google Firebase Authentication</td><td>Deleted with <strong>Settings → Delete all my data</strong>, or on request by email (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, see section 9)</td></tr>
       <tr><td><strong>Request counter</strong> linked to this identifier</td><td>Prevent abuse of the server</td><td>Upstash (Redis database)</td><td>Automatically deleted <strong>24 hours</strong> after your last request of the day</td></tr>
       <tr><td><strong>Monthly Ouija counter</strong> linked to this identifier (no name stored)</td><td>Limit the monthly revelation</td><td>Upstash</td><td>Automatically deleted after <strong>35 days</strong></td></tr>
       <tr><td><strong>IP address</strong></td><td>Needed for any internet connection</td><td>Every service contacted</td><td>Not stored by our code; see logs above</td></tr>
       <tr><td><strong>Expo installation identifier</strong></td><td>Download app updates</td><td>Expo (United States)</td><td>Kept according to Expo's policy (<a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a>)</td></tr>
+      <tr><td><strong>Firebase App Check token</strong> (Google Play Integrity check): it certifies that the app is genuine (not modified); it contains neither your name, nor your questions, nor anything you type</td><td>Check that requests really come from the genuine app (protection against modified copies and bots); needed for the app to work, no consent required</td><td>Google (Firebase App Check, Google Play Integrity)</td><td>Token valid for <strong>7 days at most</strong>, not kept by Firebase (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>); Play Integrity check according to Google's policy (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>)</td></tr>
     </table></div>
     <p>Legal basis: <strong>legitimate interest</strong> (security and proper operation of the service, Article 6(1)(f) GDPR).</p>
     <h2>6. Purchases</h2>
@@ -352,6 +365,14 @@
       <li>Legal basis: <strong>your consent</strong> (6(1)(a)). Withdrawing it does not affect what was done before.</li>
       <li>Duration: detailed events are kept for <strong>2 months</strong>; data linked to the user identifier for <strong>14 months</strong>, a period that restarts each time you use the app again.</li>
     </ul>
+    <h3>Crash reports (Firebase Crashlytics)</h3>
+    <p>With <strong>the same consent</strong>, if the app crashes, <strong>Firebase Crashlytics</strong> (Google) receives a report: device model, Android and app version, name of the screen concerned, technical trace of the error and a Crashlytics installation identifier. <strong>No personal content</strong> (questions, dreams, readings, first name) is attached.</p>
+    <ul>
+      <li><strong>Without your consent, no report is sent.</strong> Reports stored on the phone before you consent are deleted when you accept.</li>
+      <li>If you later refuse (<strong>Settings → Personal data</strong>), sending stops. <strong>Settings → Delete all my data</strong> also stops it and deletes reports not yet sent.</li>
+      <li>Purpose: fixing bugs. Legal basis: <strong>your consent</strong> (6(1)(a)).</li>
+      <li>Duration: kept for <strong>90 days</strong> by Google, according to its policy (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>).</li>
+    </ul>
     <h2>8. List of service providers</h2>
     <div class="table-wrap"><table>
       <tr><th>Provider</th><th>Role</th><th>Country</th></tr>
@@ -362,6 +383,8 @@
       <tr><td>Upstash Inc.</td><td>Anti-abuse counters</td><td>United States (company); location according to Upstash's policy (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
       <tr><td>Google (Firebase Authentication)</td><td>Anonymous identifier</td><td>United States / Ireland</td></tr>
       <tr><td>Google (Analytics for Firebase, Google Ads)</td><td>Statistics and ad measurement, <strong>with consent</strong></td><td>United States / Ireland</td></tr>
+      <tr><td>Google (Firebase Crashlytics)</td><td>Crash reports, <strong>with consent</strong></td><td>United States / Ireland</td></tr>
+      <tr><td>Google (Firebase App Check, Google Play Integrity)</td><td>Checking that the app is genuine</td><td>United States / Ireland</td></tr>
       <tr><td>Google Play</td><td>App distribution, payments</td><td>United States / Ireland</td></tr>
       <tr><td>RevenueCat Inc.</td><td>Purchase management</td><td>United States</td></tr>
       <tr><td>Expo (650 Industries Inc.)</td><td>App updates</td><td>United States</td></tr>
@@ -389,10 +412,11 @@
     </ul>
     <h3>What you can do yourself, in the app</h3>
     <ul>
+      <li><strong>Settings → Delete all my data</strong>: deletes <strong>everything the app keeps on the phone</strong> (profile, dreams, history, settings, progress, reminders), deletes the anonymous Firebase identifier, turns off statistics and crash reports, then restarts the app. Your <strong>subscription is not deleted</strong>: it stays linked to your Google Play account ("Restore" button).</li>
       <li><strong>Settings → Clear data</strong>: deletes your first name and birth chart.</li>
       <li><strong>Settings → Clear history</strong>: deletes the history of your readings.</li>
       <li><strong>Dream journal</strong>: delete your dreams.</li>
-      <li><strong>Settings → Personal data</strong> (statistics): turns off Google Analytics.</li>
+      <li><strong>Settings → Personal data</strong> (statistics): turns off Google Analytics and Firebase Crashlytics.</li>
       <li><strong>Uninstalling the app</strong> deletes the data on the phone (except a possible copy in your Android backup, see section 3).</li>
     </ul>
     <h3>By email</h3>
@@ -435,7 +459,7 @@
       <li>Tenebris <strong>no te pide crear una cuenta</strong> ni dar un correo electrónico.</li>
       <li>La mayoría de tus datos se quedan <strong>en tu teléfono</strong>.</li>
       <li><strong>Cuando usas una función de IA</strong> (oráculo, Ouija, Spirit Box, interpretación de sueños, horóscopo, ritual personalizado, runas, Espejo), el texto necesario se envía a nuestro servidor y luego a un proveedor de inteligencia artificial (<strong>OpenAI</strong>, <strong>Mistral AI</strong> o <strong>Groq</strong>) para redactar la respuesta. Para personalizar el oráculo, este envío puede incluir tu <strong>nombre</strong>, tu <strong>carta astral</strong>, tus <strong>últimas preguntas</strong> y un <strong>extracto de tus últimos sueños</strong>.</li>
-      <li>Las <strong>estadísticas de Google Analytics</strong> solo se activan <strong>si aceptas</strong>. Puedes cambiar de opinión en cualquier momento.</li>
+      <li>Las <strong>estadísticas de Google Analytics</strong> y los <strong>informes de fallos de Firebase Crashlytics</strong> solo se activan <strong>si aceptas</strong>. Puedes cambiar de opinión en cualquier momento.</li>
       <li>La aplicación no muestra publicidad. No se vende ningún dato.</li>
     </ul>
     <h2>3. Datos guardados solo en tu teléfono</h2>
@@ -481,11 +505,12 @@
     <h2>5. Identificadores técnicos</h2>
     <div class="table-wrap"><table>
       <tr><th>Dato</th><th>Para qué sirve</th><th>Dónde</th><th>Duración</th></tr>
-      <tr><td><strong>Identificador anónimo de Firebase</strong>, creado automáticamente en el primer inicio (no es una cuenta: sin nombre, sin correo)</td><td>Demostrar a nuestro servidor que la solicitud viene de la aplicación; limitar abusos</td><td>Google Firebase Authentication</td><td>Se conserva hasta que pidas su borrado por correo electrónico (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, ver punto 9)</td></tr>
+      <tr><td><strong>Identificador anónimo de Firebase</strong>, creado automáticamente en el primer inicio (no es una cuenta: sin nombre, sin correo)</td><td>Demostrar a nuestro servidor que la solicitud viene de la aplicación; limitar abusos</td><td>Google Firebase Authentication</td><td>Se borra con <strong>Ajustes → Borrar todos mis datos</strong>, o a petición por correo electrónico (<strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>, ver punto 9)</td></tr>
       <tr><td><strong>Contador de solicitudes</strong> vinculado a este identificador</td><td>Impedir el uso abusivo del servidor</td><td>Upstash (base Redis)</td><td>Se borra automáticamente <strong>24 horas</strong> después de tu última solicitud del día</td></tr>
       <tr><td><strong>Contador mensual de la Ouija</strong> vinculado a este identificador (no se guarda ningún nombre)</td><td>Limitar la revelación mensual</td><td>Upstash</td><td>Se borra automáticamente a los <strong>35 días</strong></td></tr>
       <tr><td><strong>Dirección IP</strong></td><td>Necesaria para cualquier conexión a internet</td><td>Cada servicio contactado</td><td>No almacenada por nuestro código; ver registros arriba</td></tr>
       <tr><td><strong>Identificador de instalación de Expo</strong></td><td>Descargar las actualizaciones de la aplicación</td><td>Expo (Estados Unidos)</td><td>Se conserva según la política de Expo (<a href="https://expo.dev/privacy" target="_blank" rel="noopener">expo.dev/privacy</a>)</td></tr>
+      <tr><td><strong>Token de Firebase App Check</strong> (verificación Google Play Integrity): certifica que la aplicación es auténtica (no modificada); no contiene ni tu nombre, ni tus preguntas, ni nada de lo que escribes</td><td>Comprobar que las solicitudes vienen de la aplicación auténtica (protección contra copias modificadas y robots); necesario para el funcionamiento, sin consentimiento</td><td>Google (Firebase App Check, Google Play Integrity)</td><td>Token válido <strong>7 días como máximo</strong>, no conservado por Firebase (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>); verificación Play Integrity según la política de Google (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>)</td></tr>
     </table></div>
     <p>Base jurídica: <strong>interés legítimo</strong> (seguridad y buen funcionamiento del servicio, artículo 6.1.f del RGPD).</p>
     <h2>6. Compras</h2>
@@ -507,6 +532,14 @@
       <li>Base jurídica: <strong>tu consentimiento</strong> (6.1.a). Retirarlo no afecta a lo realizado antes.</li>
       <li>Duración: los eventos detallados se conservan <strong>2 meses</strong>; los datos vinculados al identificador de usuario, <strong>14 meses</strong>, plazo que vuelve a empezar cada vez que usas de nuevo la aplicación.</li>
     </ul>
+    <h3>Informes de fallos (Firebase Crashlytics)</h3>
+    <p>Con <strong>el mismo consentimiento</strong>, si la aplicación falla, <strong>Firebase Crashlytics</strong> (Google) recibe un informe: modelo del dispositivo, versión de Android y de la aplicación, nombre de la pantalla afectada, traza técnica del error y un identificador de instalación de Crashlytics. <strong>No se adjunta ningún contenido personal</strong> (preguntas, sueños, tiradas, nombre).</p>
+    <ul>
+      <li><strong>Sin tu consentimiento, no se envía ningún informe.</strong> Los informes guardados en el teléfono antes de tu consentimiento se borran en el momento en que aceptas.</li>
+      <li>Si después te niegas (<strong>Ajustes → Datos personales</strong>), el envío se detiene. <strong>Ajustes → Borrar todos mis datos</strong> también lo detiene y borra los informes aún no enviados.</li>
+      <li>Finalidad: corregir errores. Base jurídica: <strong>tu consentimiento</strong> (6.1.a).</li>
+      <li>Duración: Google los conserva <strong>90 días</strong>, según su política (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>).</li>
+    </ul>
     <h2>8. Lista de proveedores</h2>
     <div class="table-wrap"><table>
       <tr><th>Proveedor</th><th>Función</th><th>País</th></tr>
@@ -517,6 +550,8 @@
       <tr><td>Upstash Inc.</td><td>Contadores antiabuso</td><td>Estados Unidos (empresa); ubicación según la política de Upstash (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
       <tr><td>Google (Firebase Authentication)</td><td>Identificador anónimo</td><td>Estados Unidos / Irlanda</td></tr>
       <tr><td>Google (Analytics for Firebase, Google Ads)</td><td>Estadísticas y medición publicitaria, <strong>con consentimiento</strong></td><td>Estados Unidos / Irlanda</td></tr>
+      <tr><td>Google (Firebase Crashlytics)</td><td>Informes de fallos, <strong>con consentimiento</strong></td><td>Estados Unidos / Irlanda</td></tr>
+      <tr><td>Google (Firebase App Check, Google Play Integrity)</td><td>Verificación de la autenticidad de la aplicación</td><td>Estados Unidos / Irlanda</td></tr>
       <tr><td>Google Play</td><td>Distribución de la aplicación, pagos</td><td>Estados Unidos / Irlanda</td></tr>
       <tr><td>RevenueCat Inc.</td><td>Gestión de compras</td><td>Estados Unidos</td></tr>
       <tr><td>Expo (650 Industries Inc.)</td><td>Actualizaciones de la aplicación</td><td>Estados Unidos</td></tr>
@@ -544,10 +579,11 @@
     </ul>
     <h3>Lo que puedes hacer tú mismo en la aplicación</h3>
     <ul>
+      <li><strong>Ajustes → Borrar todos mis datos</strong>: borra <strong>todo lo que la aplicación guarda en el teléfono</strong> (perfil, sueños, historial, ajustes, progreso, recordatorios), borra el identificador anónimo de Firebase, desactiva las estadísticas y los informes de fallos y reinicia la aplicación. Tu <strong>suscripción no se borra</strong>: sigue vinculada a tu cuenta de Google Play (botón «Restaurar»).</li>
       <li><strong>Ajustes → Borrar datos</strong>: borra tu nombre y tu carta natal.</li>
       <li><strong>Ajustes → Vaciar el historial</strong>: borra el historial de tus consultas.</li>
       <li><strong>Diario de sueños</strong>: borra tus sueños.</li>
-      <li><strong>Ajustes → Datos personales</strong> (estadísticas): desactiva Google Analytics.</li>
+      <li><strong>Ajustes → Datos personales</strong> (estadísticas): desactiva Google Analytics y Firebase Crashlytics.</li>
       <li><strong>Desinstalar la aplicación</strong> borra los datos del teléfono (salvo una posible copia en tu copia de seguridad de Android, ver punto 3).</li>
     </ul>
     <h3>Por correo electrónico</h3>
