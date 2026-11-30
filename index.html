@@ -108,7 +108,7 @@
   <!-- FRANÇAIS -->
   <div id="francais" lang="fr">
 
-    <p><strong>Dernière mise à jour : 28 novembre 2026</strong></p>
+    <p><strong>Dernière mise à jour : 30 novembre 2026</strong></p>
     <p>Cette page explique, simplement, quelles données l'application Tenebris utilise, où elles vont, combien de temps elles sont gardées et comment exercer vos droits.</p>
     <div class="disclaimer-box">
       <p><strong style="color:#C9A84C">Avertissement de divertissement.</strong> Tenebris est une application de <strong>divertissement ésotérique</strong>. Ses contenus (tarot, astrologie, runes, oracle, Ouija, rituels, interprétation des rêves) s'inspirent de traditions historiques, mythologiques et symboliques, à des fins récréatives. Les réponses de l'IA sont des textes de divertissement.</p>
@@ -124,7 +124,7 @@
     <ul>
       <li>Tenebris <strong>ne vous demande pas de créer de compte</strong>, ni d'adresse e-mail.</li>
       <li>La plupart de vos données restent <strong>sur votre téléphone</strong>.</li>
-      <li><strong>Quand vous utilisez une fonction d'IA</strong> (oracle, Ouija, Spirit Box, interprétation de rêve, horoscope, rituel personnalisé, runes, Miroir), le texte nécessaire est envoyé à notre serveur, puis à un fournisseur d'intelligence artificielle (<strong>OpenAI</strong> ou <strong>Groq</strong>) pour écrire la réponse. Pour personnaliser l'oracle, cet envoi peut inclure votre <strong>prénom</strong>, votre <strong>thème astral</strong>, vos <strong>dernières questions</strong> et un <strong>extrait de vos derniers rêves</strong>.</li>
+      <li><strong>Quand vous utilisez une fonction d'IA</strong> (oracle, Ouija, Spirit Box, interprétation de rêve, horoscope, rituel personnalisé, runes, Miroir), le texte nécessaire est envoyé à notre serveur, puis à un fournisseur d'intelligence artificielle (<strong>OpenAI</strong>, <strong>Mistral AI</strong> ou <strong>Groq</strong>) pour écrire la réponse. Pour personnaliser l'oracle, cet envoi peut inclure votre <strong>prénom</strong>, votre <strong>thème astral</strong>, vos <strong>dernières questions</strong> et un <strong>extrait de vos derniers rêves</strong>.</li>
       <li>Les <strong>statistiques Google Analytics</strong> ne sont activées <strong>que si vous acceptez</strong>. Vous pouvez changer d'avis à tout moment.</li>
       <li>Aucune publicité n'est affichée dans l'application. Aucune donnée n'est vendue.</li>
     </ul>
@@ -156,12 +156,13 @@
     <h3>Où ça va</h3>
     <ol>
       <li><strong>Notre serveur</strong>, hébergé par <strong>Vercel</strong> (États-Unis). Il vérifie que la demande vient bien de l'application, puis transmet le texte à l'IA. Notre code <strong>n'enregistre pas</strong> le contenu de vos questions ; il n'enregistre que des messages d'erreur techniques.</li>
-      <li><strong>Le fournisseur d'IA</strong> qui écrit la réponse : <strong>OpenAI</strong> (États-Unis) en priorité, <strong>Groq</strong> (États-Unis) en secours si OpenAI ne répond pas (ou l'inverse selon nos réglages).</li>
+      <li><strong>Le fournisseur d'IA</strong> qui écrit la réponse : <strong>OpenAI</strong> (États-Unis) en priorité ; si OpenAI ne répond pas, <strong>Mistral AI</strong> (France, Union européenne) ; puis <strong>Groq</strong> (États-Unis) en dernier secours (l'ordre peut changer selon nos réglages).</li>
     </ol>
     <h3>Combien de temps</h3>
     <ul>
       <li>Sur notre serveur : le texte n'est pas stocké ; il ne sert que le temps de produire la réponse.</li>
       <li>Chez <strong>Groq</strong> : conservées selon la politique de Groq (<a href="https://groq.com/privacy-policy" target="_blank" rel="noopener">groq.com/privacy-policy</a>).</li>
+      <li>Chez <strong>Mistral AI</strong> : les données ne sont <strong>pas utilisées pour entraîner</strong> ses modèles (option désactivée sur notre compte). Mistral AI est une société française : les données sont traitées principalement dans l'Union européenne, et tout transfert éventuel hors de l'UE est encadré par des clauses contractuelles types. Elles sont conservées selon la politique de Mistral AI (<a href="https://legal.mistral.ai/terms/privacy-policy" target="_blank" rel="noopener">legal.mistral.ai/terms/privacy-policy</a>).</li>
       <li>Chez <strong>OpenAI</strong> : les données ne sont <strong>pas utilisées pour entraîner</strong> ses modèles (partage désactivé sur notre compte). OpenAI peut les conserver <strong>jusqu'à 30 jours</strong>, uniquement pour détecter les abus, puis les supprime (<a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">openai.com/enterprise-privacy</a>).</li>
       <li>Journaux techniques de Vercel (adresse IP, heure, page appelée) : conservés selon la politique de Vercel (<a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a>).</li>
     </ul>
@@ -201,6 +202,7 @@
       <tr><th>Prestataire</th><th>Rôle</th><th>Pays</th></tr>
       <tr><td>Vercel Inc.</td><td>Hébergement de notre serveur</td><td>États-Unis (serveur à Washington, région iad1)</td></tr>
       <tr><td>OpenAI</td><td>Intelligence artificielle (réponses)</td><td>États-Unis</td></tr>
+      <tr><td>Mistral AI</td><td>Intelligence artificielle (réponses)</td><td>France (Union européenne)</td></tr>
       <tr><td>Groq Inc.</td><td>Intelligence artificielle (réponses)</td><td>États-Unis</td></tr>
       <tr><td>Upstash Inc.</td><td>Compteurs anti-abus</td><td>États-Unis (société) ; localisation selon la politique d'Upstash (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
       <tr><td>Google (Firebase Authentication)</td><td>Identifiant anonyme</td><td>États-Unis / Irlande</td></tr>
@@ -217,6 +219,7 @@
       <li>vers <strong>OpenAI</strong> : le texte nécessaire pour écrire la réponse de l'IA ;</li>
       <li>et vers les autres prestataires américains de la liste ci-dessus (Groq, Google, RevenueCat, Expo).</li>
     </ul>
+    <p><strong>Mistral AI</strong> est une société française : les données qui lui sont envoyées sont traitées principalement dans l'Union européenne ; tout transfert éventuel hors de l'UE est encadré par des <strong>clauses contractuelles types</strong>.</p>
     <p>Ces transferts reposent, selon le prestataire, sur la <strong>certification Data Privacy Framework</strong> (cadre UE–États-Unis, article 45 du RGPD) ou sur les <strong>clauses contractuelles types</strong> de la Commission européenne (article 46 du RGPD). Vous pouvez nous demander plus d'informations sur ces garanties à <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>.</p>
     <h2>9. Vos droits</h2>
     <p>Vous pouvez à tout moment :</p>
@@ -260,7 +263,7 @@
   <!-- ENGLISH -->
   <div id="english" lang="en">
 
-    <p><strong>Last updated: 28 November 2026</strong></p>
+    <p><strong>Last updated: 30 November 2026</strong></p>
     <p>This page explains, in plain words, what data the Tenebris app uses, where it goes, how long it is kept and how to exercise your rights.</p>
     <div class="disclaimer-box">
       <p><strong style="color:#C9A84C">Entertainment notice.</strong> Tenebris is an <strong>esoteric entertainment app</strong>. Its content (tarot, astrology, runes, oracle, Ouija, rituals, dream interpretation) draws on historical, mythological and symbolic traditions, for recreational purposes. The AI's answers are entertainment texts.</p>
@@ -276,7 +279,7 @@
     <ul>
       <li>Tenebris <strong>does not ask you to create an account</strong> or give an email address.</li>
       <li>Most of your data stays <strong>on your phone</strong>.</li>
-      <li><strong>When you use an AI feature</strong> (oracle, Ouija, Spirit Box, dream interpretation, horoscope, custom ritual, runes, Mirror), the necessary text is sent to our server, then to an artificial intelligence provider (<strong>OpenAI</strong> or <strong>Groq</strong>) to write the answer. To personalise the oracle, this may include your <strong>first name</strong>, your <strong>birth chart</strong>, your <strong>latest questions</strong> and an <strong>excerpt of your latest dreams</strong>.</li>
+      <li><strong>When you use an AI feature</strong> (oracle, Ouija, Spirit Box, dream interpretation, horoscope, custom ritual, runes, Mirror), the necessary text is sent to our server, then to an artificial intelligence provider (<strong>OpenAI</strong>, <strong>Mistral AI</strong> or <strong>Groq</strong>) to write the answer. To personalise the oracle, this may include your <strong>first name</strong>, your <strong>birth chart</strong>, your <strong>latest questions</strong> and an <strong>excerpt of your latest dreams</strong>.</li>
       <li><strong>Google Analytics statistics</strong> are turned on <strong>only if you agree</strong>. You can change your mind at any time.</li>
       <li>No ads are shown in the app. No data is sold.</li>
     </ul>
@@ -308,12 +311,13 @@
     <h3>Where it goes</h3>
     <ol>
       <li><strong>Our server</strong>, hosted by <strong>Vercel</strong> (United States). It checks that the request comes from the app, then passes the text to the AI. Our code <strong>does not record</strong> the content of your questions; it only records technical error messages.</li>
-      <li><strong>The AI provider</strong> that writes the answer: <strong>OpenAI</strong> (United States) first, <strong>Groq</strong> (United States) as a backup if OpenAI does not respond (or the other way round, depending on our settings).</li>
+      <li><strong>The AI provider</strong> that writes the answer: <strong>OpenAI</strong> (United States) first; if OpenAI does not respond, <strong>Mistral AI</strong> (France, European Union); then <strong>Groq</strong> (United States) as a last backup (the order may change depending on our settings).</li>
     </ol>
     <h3>How long</h3>
     <ul>
       <li>On our server: the text is not stored; it is only used while the answer is produced.</li>
       <li>At <strong>Groq</strong>: kept according to Groq's policy (<a href="https://groq.com/privacy-policy" target="_blank" rel="noopener">groq.com/privacy-policy</a>).</li>
+      <li>At <strong>Mistral AI</strong>: the data is <strong>not used to train</strong> its models (option turned off on our account). Mistral AI is a French company: the data is processed mainly in the European Union, and any transfer outside the EU is covered by Standard Contractual Clauses. It is kept according to Mistral AI's policy (<a href="https://legal.mistral.ai/terms/privacy-policy" target="_blank" rel="noopener">legal.mistral.ai/terms/privacy-policy</a>).</li>
       <li>At <strong>OpenAI</strong>: the data is <strong>not used to train</strong> its models (sharing turned off on our account). OpenAI may keep it for <strong>up to 30 days</strong>, only to detect abuse, and then deletes it (<a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">openai.com/enterprise-privacy</a>).</li>
       <li>Vercel technical logs (IP address, time, page requested): kept according to Vercel's policy (<a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a>).</li>
     </ul>
@@ -353,6 +357,7 @@
       <tr><th>Provider</th><th>Role</th><th>Country</th></tr>
       <tr><td>Vercel Inc.</td><td>Hosting of our server</td><td>United States (server in Washington, D.C., region iad1)</td></tr>
       <tr><td>OpenAI</td><td>Artificial intelligence (answers)</td><td>United States</td></tr>
+      <tr><td>Mistral AI</td><td>Artificial intelligence (answers)</td><td>France (European Union)</td></tr>
       <tr><td>Groq Inc.</td><td>Artificial intelligence (answers)</td><td>United States</td></tr>
       <tr><td>Upstash Inc.</td><td>Anti-abuse counters</td><td>United States (company); location according to Upstash's policy (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
       <tr><td>Google (Firebase Authentication)</td><td>Anonymous identifier</td><td>United States / Ireland</td></tr>
@@ -369,6 +374,7 @@
       <li>to <strong>OpenAI</strong>: the text needed to write the AI's answer;</li>
       <li>and to the other US providers in the list above (Groq, Google, RevenueCat, Expo).</li>
     </ul>
+    <p><strong>Mistral AI</strong> is a French company: the data sent to it is processed mainly in the European Union; any transfer outside the EU is covered by <strong>Standard Contractual Clauses</strong>.</p>
     <p>Depending on the provider, these transfers rely on <strong>Data Privacy Framework certification</strong> (EU–US framework, Article 45 GDPR) or on the European Commission's <strong>Standard Contractual Clauses</strong> (Article 46 GDPR). You can ask us for more information about these safeguards at <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>.</p>
     <h2>9. Your rights</h2>
     <p>At any time, you can:</p>
@@ -412,7 +418,7 @@
   <!-- ESPAÑOL -->
   <div id="espanol" lang="es">
 
-    <p><strong>Última actualización: 28 de noviembre de 2026</strong></p>
+    <p><strong>Última actualización: 30 de noviembre de 2026</strong></p>
     <p>Esta página explica, con palabras sencillas, qué datos utiliza la aplicación Tenebris, adónde van, cuánto tiempo se conservan y cómo ejercer tus derechos.</p>
     <div class="disclaimer-box">
       <p><strong style="color:#C9A84C">Aviso de entretenimiento.</strong> Tenebris es una aplicación de <strong>entretenimiento esotérico</strong>. Sus contenidos (tarot, astrología, runas, oráculo, Ouija, rituales, interpretación de sueños) se inspiran en tradiciones históricas, mitológicas y simbólicas, con fines recreativos. Las respuestas de la IA son textos de entretenimiento.</p>
@@ -428,7 +434,7 @@
     <ul>
       <li>Tenebris <strong>no te pide crear una cuenta</strong> ni dar un correo electrónico.</li>
       <li>La mayoría de tus datos se quedan <strong>en tu teléfono</strong>.</li>
-      <li><strong>Cuando usas una función de IA</strong> (oráculo, Ouija, Spirit Box, interpretación de sueños, horóscopo, ritual personalizado, runas, Espejo), el texto necesario se envía a nuestro servidor y luego a un proveedor de inteligencia artificial (<strong>OpenAI</strong> o <strong>Groq</strong>) para redactar la respuesta. Para personalizar el oráculo, este envío puede incluir tu <strong>nombre</strong>, tu <strong>carta astral</strong>, tus <strong>últimas preguntas</strong> y un <strong>extracto de tus últimos sueños</strong>.</li>
+      <li><strong>Cuando usas una función de IA</strong> (oráculo, Ouija, Spirit Box, interpretación de sueños, horóscopo, ritual personalizado, runas, Espejo), el texto necesario se envía a nuestro servidor y luego a un proveedor de inteligencia artificial (<strong>OpenAI</strong>, <strong>Mistral AI</strong> o <strong>Groq</strong>) para redactar la respuesta. Para personalizar el oráculo, este envío puede incluir tu <strong>nombre</strong>, tu <strong>carta astral</strong>, tus <strong>últimas preguntas</strong> y un <strong>extracto de tus últimos sueños</strong>.</li>
       <li>Las <strong>estadísticas de Google Analytics</strong> solo se activan <strong>si aceptas</strong>. Puedes cambiar de opinión en cualquier momento.</li>
       <li>La aplicación no muestra publicidad. No se vende ningún dato.</li>
     </ul>
@@ -460,12 +466,13 @@
     <h3>Adónde va</h3>
     <ol>
       <li><strong>Nuestro servidor</strong>, alojado por <strong>Vercel</strong> (Estados Unidos). Comprueba que la solicitud viene de la aplicación y luego transmite el texto a la IA. Nuestro código <strong>no registra</strong> el contenido de tus preguntas; solo registra mensajes de error técnicos.</li>
-      <li><strong>El proveedor de IA</strong> que redacta la respuesta: <strong>OpenAI</strong> (Estados Unidos) en primer lugar, <strong>Groq</strong> (Estados Unidos) como respaldo si OpenAI no responde (o al revés, según nuestra configuración).</li>
+      <li><strong>El proveedor de IA</strong> que redacta la respuesta: <strong>OpenAI</strong> (Estados Unidos) en primer lugar; si OpenAI no responde, <strong>Mistral AI</strong> (Francia, Unión Europea); y después <strong>Groq</strong> (Estados Unidos) como último respaldo (el orden puede cambiar según nuestra configuración).</li>
     </ol>
     <h3>Cuánto tiempo</h3>
     <ul>
       <li>En nuestro servidor: el texto no se almacena; solo se usa mientras se produce la respuesta.</li>
       <li>En <strong>Groq</strong>: se conservan según la política de Groq (<a href="https://groq.com/privacy-policy" target="_blank" rel="noopener">groq.com/privacy-policy</a>).</li>
+      <li>En <strong>Mistral AI</strong>: los datos <strong>no se usan para entrenar</strong> sus modelos (opción desactivada en nuestra cuenta). Mistral AI es una empresa francesa: los datos se tratan principalmente en la Unión Europea, y cualquier transferencia fuera de la UE está amparada por cláusulas contractuales tipo. Se conservan según la política de Mistral AI (<a href="https://legal.mistral.ai/terms/privacy-policy" target="_blank" rel="noopener">legal.mistral.ai/terms/privacy-policy</a>).</li>
       <li>En <strong>OpenAI</strong>: los datos <strong>no se usan para entrenar</strong> sus modelos (compartición desactivada en nuestra cuenta). OpenAI puede conservarlos <strong>hasta 30 días</strong>, solo para detectar abusos, y después los borra (<a href="https://openai.com/enterprise-privacy/" target="_blank" rel="noopener">openai.com/enterprise-privacy</a>).</li>
       <li>Registros técnicos de Vercel (dirección IP, hora, página solicitada): se conservan según la política de Vercel (<a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a>).</li>
     </ul>
@@ -505,6 +512,7 @@
       <tr><th>Proveedor</th><th>Función</th><th>País</th></tr>
       <tr><td>Vercel Inc.</td><td>Alojamiento de nuestro servidor</td><td>Estados Unidos (servidor en Washington D. C., región iad1)</td></tr>
       <tr><td>OpenAI</td><td>Inteligencia artificial (respuestas)</td><td>Estados Unidos</td></tr>
+      <tr><td>Mistral AI</td><td>Inteligencia artificial (respuestas)</td><td>Francia (Unión Europea)</td></tr>
       <tr><td>Groq Inc.</td><td>Inteligencia artificial (respuestas)</td><td>Estados Unidos</td></tr>
       <tr><td>Upstash Inc.</td><td>Contadores antiabuso</td><td>Estados Unidos (empresa); ubicación según la política de Upstash (<a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener">upstash.com/trust/privacy.pdf</a>)</td></tr>
       <tr><td>Google (Firebase Authentication)</td><td>Identificador anónimo</td><td>Estados Unidos / Irlanda</td></tr>
@@ -521,6 +529,7 @@
       <li>a <strong>OpenAI</strong>: el texto necesario para redactar la respuesta de la IA;</li>
       <li>y a los demás proveedores estadounidenses de la lista anterior (Groq, Google, RevenueCat, Expo).</li>
     </ul>
+    <p><strong>Mistral AI</strong> es una empresa francesa: los datos que se le envían se tratan principalmente en la Unión Europea; cualquier transferencia fuera de la UE está amparada por <strong>cláusulas contractuales tipo</strong>.</p>
     <p>Según el proveedor, estas transferencias se basan en la <strong>certificación Data Privacy Framework</strong> (marco UE-EE. UU., artículo 45 del RGPD) o en las <strong>cláusulas contractuales tipo</strong> de la Comisión Europea (artículo 46 del RGPD). Puedes pedirnos más información sobre estas garantías en <strong><a href="mailto:contact.tenebris@gmail.com">contact.tenebris@gmail.com</a></strong>.</p>
     <h2>9. Tus derechos</h2>
     <p>En cualquier momento puedes:</p>
@@ -559,7 +568,7 @@
 
   </div>
 
-  <p class="updated">Dernière mise à jour · Last updated · Última actualización : 28/11/2026</p>
+  <p class="updated">Dernière mise à jour · Last updated · Última actualización : 30/11/2026</p>
 
 </div>
 </body>
